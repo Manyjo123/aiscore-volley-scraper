@@ -1,81 +1,85 @@
 {
- "generated": "2026-12-08T11:50:24Z",
+ "generated": "2026-12-08T22:49:56Z",
  "matches": [
   {
-   "match_id": "ezk95izy15xu17n",
-   "league": "Sultanlar Ligi Women",
-   "home": "Fenerbahce Women",
-   "away": "Goztepe Women",
-   "start": "1796727600",
+   "match_id": "l6kexi0pzp1ivq5",
+   "league": "SuperLiga",
+   "home": "Guarulhos",
+   "away": "Norde Volei",
+   "start": "1796765400",
    "status": "436",
-   "set_home": 2,
-   "set_away": 0,
+   "set_home": 1,
+   "set_away": 2,
    "sets": [
     [
-     25,
-     14
+     20,
+     25
     ],
     [
      25,
-     14
+     27
+    ],
+    [
+     5,
+     4
     ]
    ],
    "pt_home": 50,
-   "pt_away": 28,
+   "pt_away": 56,
    "odds": {
     "AH": {
      "open": [
-      "1.33",
+      "1.9",
       "0",
-      "3.25",
+      "1.8",
       "0"
      ],
      "close": [
-      "1.33",
+      "1.9",
       "0",
-      "3.25",
+      "1.8",
       "0"
      ],
      "current": [
-      "1.05",
+      "2.1",
       "0",
-      "8.5",
+      "1.66",
       "0"
      ],
      "company": "bet365"
     },
     "1X2": {
      "open": [
-      "1.02",
+      "1.44",
       "0",
-      "10.5",
+      "2.62",
       "0"
      ],
      "close": [
-      "1.02",
+      "1.44",
       "0",
-      "10.5",
+      "2.62",
       "0"
      ],
      "current": [
-      "1",
+      "4",
       "0",
-      "26",
+      "1.22",
       "0"
      ],
      "company": "bet365"
     },
     "OU": {
      "open": [
-      "1.9",
+      "1.83",
       "0",
-      "1.8",
+      "1.83",
       "0"
      ],
      "close": [
-      "1.9",
+      "1.83",
       "0",
-      "1.8",
+      "1.83",
       "0"
      ],
      "current": [
@@ -89,23 +93,95 @@
    }
   },
   {
-   "match_id": "jek3lin18w8i9ko",
-   "league": "CVL Women",
-   "home": "Shenzhen Australian Tiger",
-   "away": "Liaoning Donggang Strawberry",
-   "start": "1796729400",
-   "status": "432",
-   "set_home": 1,
-   "set_away": 0,
+   "match_id": "xvkj9i3x9xvu879",
+   "league": "SuperLiga",
+   "home": "Suzano Volei",
+   "away": "America Volei",
+   "start": "1796765400",
+   "status": "436",
+   "set_home": 2,
+   "set_away": 1,
    "sets": [
     [
-     23,
-     10
+     25,
+     22
+    ],
+    [
+     25,
+     22
+    ],
+    [
+     7,
+     8
     ]
    ],
-   "pt_home": 23,
-   "pt_away": 10,
-   "odds": {}
+   "pt_home": 57,
+   "pt_away": 52,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.72",
+      "0",
+      "2",
+      "0"
+     ],
+     "close": [
+      "1.72",
+      "0",
+      "2",
+      "0"
+     ],
+     "current": [
+      "1.44",
+      "0",
+      "2.62",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.33",
+      "0",
+      "3.25",
+      "0"
+     ],
+     "close": [
+      "1.33",
+      "0",
+      "3.25",
+      "0"
+     ],
+     "current": [
+      "1.08",
+      "0",
+      "7",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
   }
  ]
 }
