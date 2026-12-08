@@ -1,77 +1,81 @@
 {
- "generated": "2026-12-08T01:06:06Z",
+ "generated": "2026-12-08T11:50:24Z",
  "matches": [
   {
-   "match_id": "edq0yie0m5rbe7x",
-   "league": "SuperLiga",
-   "home": "{'9': 1935765097}",
-   "away": "Volei Renata",
-   "start": "1796688000",
-   "status": "434",
-   "set_home": 0,
+   "match_id": "ezk95izy15xu17n",
+   "league": "Sultanlar Ligi Women",
+   "home": "Fenerbahce Women",
+   "away": "Goztepe Women",
+   "start": "1796727600",
+   "status": "436",
+   "set_home": 2,
    "set_away": 0,
    "sets": [
     [
-     21,
-     21
+     25,
+     14
+    ],
+    [
+     25,
+     14
     ]
    ],
-   "pt_home": 21,
-   "pt_away": 21,
+   "pt_home": 50,
+   "pt_away": 28,
    "odds": {
     "AH": {
      "open": [
-      "2.5",
+      "1.33",
       "0",
-      "1.5",
+      "3.25",
       "0"
      ],
      "close": [
-      "2.5",
+      "1.33",
       "0",
-      "1.5",
+      "3.25",
       "0"
      ],
      "current": [
-      "2",
+      "1.05",
       "0",
-      "1.72",
+      "8.5",
       "0"
      ],
      "company": "bet365"
     },
     "1X2": {
      "open": [
-      "1.72",
+      "1.02",
       "0",
-      "2",
+      "10.5",
       "0"
      ],
      "close": [
-      "1.72",
+      "1.02",
       "0",
-      "2",
+      "10.5",
       "0"
      ],
      "current": [
-      "3",
+      "1",
       "0",
-      "1.36",
+      "26",
       "0"
      ],
      "company": "bet365"
     },
     "OU": {
      "open": [
-      "1.83",
+      "1.9",
       "0",
-      "1.83",
+      "1.8",
       "0"
      ],
      "close": [
-      "1.83",
+      "1.9",
       "0",
-      "1.83",
+      "1.8",
       "0"
      ],
      "current": [
@@ -83,6 +87,25 @@
      "company": "bet365"
     }
    }
+  },
+  {
+   "match_id": "jek3lin18w8i9ko",
+   "league": "CVL Women",
+   "home": "Shenzhen Australian Tiger",
+   "away": "Liaoning Donggang Strawberry",
+   "start": "1796729400",
+   "status": "432",
+   "set_home": 1,
+   "set_away": 0,
+   "sets": [
+    [
+     23,
+     10
+    ]
+   ],
+   "pt_home": 23,
+   "pt_away": 10,
+   "odds": {}
   }
  ]
 }
