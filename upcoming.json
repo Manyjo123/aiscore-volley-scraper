@@ -1,287 +1,182 @@
 {
- "generated": "2026-12-08T14:57:45Z",
+ "generated": "2026-12-09T17:26:31Z",
  "matches": [
   {
-   "match_id": "ezk95iz03mrb17n",
+   "match_id": "xvkj9i3r85jc879",
    "league": "",
-   "home": "Rush & Cash",
-   "away": "Samsung Blue Fangs",
+   "home": "KB Stars",
+   "away": "Cheonan Hyundai Capital Skywalkers",
    "start": null,
    "status": null,
    "odds": {}
   },
   {
-   "match_id": "vrqwpim144wf4kn",
+   "match_id": "j374zir8041ugko",
    "league": "",
-   "home": "Daejeon KGC Women",
-   "away": "AI Peppers Women",
+   "home": "Incheon Heungkuk Pink Spiders Women",
+   "away": "Expressway Co Women",
    "start": null,
    "status": null,
    "odds": {}
   },
   {
-   "match_id": "o07d9i8g5znsmqn",
+   "match_id": "9gkldiwl9eramqx",
    "league": "",
-   "home": "Zhejiang Xitang Yaozhuang",
-   "away": "Tianjin Bohai Bank",
-   "start": null,
-   "status": null,
-   "odds": {
-    "AH": {
-     "open": [
-      "2.62",
-      "-2.5",
-      "1.44",
-      "0"
-     ],
-     "close": [
-      "2.62",
-      "-2.5",
-      "1.44",
-      "0"
-     ],
-     "current": [
-      "2.62",
-      "-2.5",
-      "1.44",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "8",
-      "0",
-      "1.06",
-      "0"
-     ],
-     "close": [
-      "8",
-      "0",
-      "1.06",
-      "0"
-     ],
-     "current": [
-      "8",
-      "0",
-      "1.06",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "132.5",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "132.5",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "132.5",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "vrqwpimz4j2u4kn",
-   "league": "",
-   "home": "Jiangxi Shangrao Aofei",
-   "away": "Yunnan",
+   "home": "Tyumen",
+   "away": "Volzhanin Kostroma",
    "start": null,
    "status": null,
    "odds": {}
   },
   {
-   "match_id": "ndqm9imgwvmfrkv",
+   "match_id": "jr7oviwxv2xugk0",
    "league": "",
-   "home": "Henan Shuanghui",
-   "away": "Beijing Arctic Ocean",
-   "start": null,
-   "status": null,
-   "odds": {
-    "AH": {
-     "open": [
-      "2",
-      "-2.5",
-      "1.72",
-      "0"
-     ],
-     "close": [
-      "2",
-      "-2.5",
-      "1.72",
-      "0"
-     ],
-     "current": [
-      "2",
-      "-2.5",
-      "1.72",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "6",
-      "0",
-      "1.11",
-      "0"
-     ],
-     "close": [
-      "6",
-      "0",
-      "1.11",
-      "0"
-     ],
-     "current": [
-      "6",
-      "0",
-      "1.11",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "138.5",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "138.5",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "138.5",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "63kvyiw4j01ixke",
-   "league": "",
-   "home": "Vakifbank Women",
-   "away": "Al Ahly Women",
+   "home": "Yenisey Women",
+   "away": "Dynamo Moscow Women",
    "start": null,
    "status": null,
    "odds": {}
   },
   {
-   "match_id": "o17pvi8pzprhy7j",
+   "match_id": "jek3lin1nwjh9ko",
    "league": "",
-   "home": "Atyrau",
-   "away": "Zhayik Uralsk",
+   "home": "Goa Guardians",
+   "away": "Chennai Blitz",
    "start": null,
    "status": null,
    "odds": {}
   },
   {
-   "match_id": "jr7oviwdjdjtgk0",
+   "match_id": "jr7oviwxn8mcgk0",
    "league": "",
-   "home": "Burevestnik Almaty",
-   "away": "Aktobe",
+   "home": "Nizhnevartovsk",
+   "away": "Kama",
    "start": null,
    "status": null,
    "odds": {}
   },
   {
-   "match_id": "9gkldiwo3ooimqx",
+   "match_id": "o17pvi81rygay7j",
    "league": "",
-   "home": "Taraz Jambil",
-   "away": "Okzhetpes",
+   "home": "Beograd Women",
+   "away": "Stara Pazova Women",
    "start": null,
    "status": null,
    "odds": {}
   },
   {
-   "match_id": "ndkzzivo9oxcxk3",
+   "match_id": "ndqm9im4552hrkv",
    "league": "",
-   "home": "Zhetyssu Zhastar",
-   "away": "Kuanysh",
+   "home": "Orenburg",
+   "away": "Yaroslavl",
    "start": null,
    "status": null,
    "odds": {}
   },
   {
-   "match_id": "6975rid0de2fgk2",
+   "match_id": "oj7xoi218jyu47g",
+   "league": "",
+   "home": "Energostroy Moscow",
+   "away": "Chelyabinsk",
+   "start": null,
+   "status": null,
+   "odds": {}
+  },
+  {
+   "match_id": "63kvyi5dpe5txke",
+   "league": "",
+   "home": "Mok Mursa II",
+   "away": "Rijeka II",
+   "start": null,
+   "status": null,
+   "odds": {}
+  },
+  {
+   "match_id": "o17pvi86v15by7j",
+   "league": "",
+   "home": "Saratov Women",
+   "away": "St. Petersburg Women",
+   "start": null,
+   "status": null,
+   "odds": {}
+  },
+  {
+   "match_id": "o07d9i8g8z2tmqn",
    "league": "",
    "home": "Calicut Heroes",
-   "away": "Kolkata Thunder Bolts",
+   "away": "Bengaluru Torpedoes",
    "start": null,
    "status": null,
    "odds": {}
   },
   {
-   "match_id": "34kgxi56ey5ie7o",
+   "match_id": "xvkj9i3j96ou879",
    "league": "",
-   "home": "CSM Bucuresti Women",
-   "away": "CSM Volei Alba Blaj Women",
+   "home": "Maritsa Plovdiv Women",
+   "away": "Maritza 2022 Women",
    "start": null,
    "status": null,
    "odds": {}
   },
   {
-   "match_id": "6975rid4zm4igk2",
+   "match_id": "34kgxi49ldyae7o",
    "league": "",
-   "home": "Khilasedichi Baku",
-   "away": "Crvena zvezda",
-   "start": null,
-   "status": null,
-   "odds": {
-    "1X2": {
-     "open": [
-      "1.44",
-      "0",
-      "2.62",
-      "0"
-     ],
-     "close": [
-      "1.44",
-      "0",
-      "2.62",
-      "0"
-     ],
-     "current": [
-      "1.44",
-      "0",
-      "2.62",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "xvkj9i3x48ph879",
-   "league": "",
-   "home": "Zhemchuzhina Women",
-   "away": "Minsk 2 Women",
+   "home": "Dunav",
+   "away": "Deya Volley",
    "start": null,
    "status": null,
    "odds": {}
   },
   {
-   "match_id": "vrqwpimj38xu4kn",
+   "match_id": "vrqwpim1rr9f4kn",
    "league": "",
-   "home": "Ordu Baku",
-   "away": "Advisie/SSS",
+   "home": "ASK N. Novgorod",
+   "away": "Ufa",
+   "start": null,
+   "status": null,
+   "odds": {}
+  },
+  {
+   "match_id": "o17pvi863mvby7j",
+   "league": "",
+   "home": "Makhachkala",
+   "away": "Barnaul",
+   "start": null,
+   "status": null,
+   "odds": {}
+  },
+  {
+   "match_id": "zrkn9i8nr9ohwql",
+   "league": "",
+   "home": "Fenerbahce 2 Women",
+   "away": "Karsiyaka Women",
+   "start": null,
+   "status": null,
+   "odds": {}
+  },
+  {
+   "match_id": "9gkldiwo3j5hmqx",
+   "league": "",
+   "home": "TTU",
+   "away": "Valio Voru",
+   "start": null,
+   "status": null,
+   "odds": {}
+  },
+  {
+   "match_id": "ndkzziv1jolhxk3",
+   "league": "",
+   "home": "Epitsentr Horodok",
+   "away": "Reshetylivka",
+   "start": null,
+   "status": null,
+   "odds": {}
+  },
+  {
+   "match_id": "527r6i51ly4i47e",
+   "league": "",
+   "home": "Epitsentr Podoliani",
+   "away": "Burevisnyk",
    "start": null,
    "status": null,
    "odds": {}
@@ -289,28 +184,92 @@
   {
    "match_id": "9gkldiwly9gsmqx",
    "league": "",
-   "home": "ZAON Kifissia Women",
-   "away": "Olympiacos Piraeus Women",
-   "start": null,
-   "status": null,
-   "odds": {}
+   "home": "",
+   "away": "",
+   "start": 1796832000,
+   "status": 436,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.66",
+      "-1.5",
+      "2.1",
+      "0"
+     ],
+     "close": [
+      "1.72",
+      "-1.5",
+      "2",
+      "0"
+     ],
+     "current": [
+      "1.66",
+      "-1.5",
+      "2.1",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "2.37",
+      "0",
+      "1.53",
+      "0"
+     ],
+     "close": [
+      "3",
+      "0",
+      "1.36",
+      "0"
+     ],
+     "current": [
+      "2.37",
+      "0",
+      "1.53",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "179.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "192.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "179.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
   },
   {
    "match_id": "o07d9i8yoovimqn",
    "league": "",
-   "home": "WVC Dynamo Moscow",
-   "away": "Dinamo-Lo",
-   "start": null,
-   "status": null,
+   "home": "",
+   "away": "",
+   "start": 1796832000,
+   "status": 100,
    "odds": {}
   },
   {
    "match_id": "jek3linx11zt9ko",
    "league": "",
-   "home": "Ziraat Bankasi",
-   "away": "Montpellier",
-   "start": null,
-   "status": null,
+   "home": "",
+   "away": "",
+   "start": 1796832000,
+   "status": 436,
    "odds": {
     "AH": {
      "open": [
@@ -320,9 +279,9 @@
       "0"
      ],
      "close": [
-      "1.66",
+      "1.61",
       "2.5",
-      "2.1",
+      "2.2",
       "0"
      ],
      "current": [
@@ -341,9 +300,9 @@
       "0"
      ],
      "close": [
-      "1.06",
+      "1.03",
       "0",
-      "8",
+      "10",
       "0"
      ],
      "current": [
@@ -362,10 +321,10 @@
       "0"
      ],
      "close": [
-      "1.83",
-      "142.5",
-      "1.83",
-      "0"
+      "1.9",
+      "145.5",
+      "1.8",
+      "1"
      ],
      "current": [
       "1.83",
@@ -381,75 +340,57 @@
    "match_id": "oj7xoi21djlu47g",
    "league": "",
    "home": "Arcada Galati",
-   "away": "PAOK",
-   "start": null,
-   "status": null,
+   "away": "",
+   "start": 1796832000,
+   "status": 438,
    "odds": {}
   },
   {
    "match_id": "edq0yiezopwue7x",
    "league": "",
    "home": "Corona Brasov Women",
-   "away": "Targu Mures Women",
-   "start": null,
-   "status": null,
-   "odds": {}
-  },
-  {
-   "match_id": "zrkn9i8r0oyhwql",
-   "league": "Superleague Women",
-   "home": "Omsk Women",
-   "away": "Yenisey Women",
-   "start": 1796660400,
-   "status": 100,
-   "odds": {}
-  },
-  {
-   "match_id": "6975rix22eysgk2",
-   "league": "Mestaruusliiga Women",
-   "home": "WoVo Women",
-   "away": "OrPo Women",
-   "start": 1796661000,
+   "away": "",
+   "start": 1796832000,
    "status": 100,
    "odds": {
     "AH": {
      "open": [
-      "1.83",
+      "1.4",
       "2.5",
-      "1.83",
+      "2.75",
       "0"
      ],
      "close": [
-      "1.83",
+      "1.4",
       "2.5",
-      "1.83",
+      "2.75",
       "0"
      ],
      "current": [
-      "1.83",
+      "1.4",
       "2.5",
-      "1.83",
+      "2.75",
       "0"
      ],
      "company": "bet365"
     },
     "1X2": {
      "open": [
-      "1.12",
+      "1.07",
       "0",
-      "5.5",
+      "7.5",
       "0"
      ],
      "close": [
-      "1.12",
+      "1.07",
       "0",
-      "5.5",
+      "7.5",
       "0"
      ],
      "current": [
-      "1.12",
+      "1.07",
       "0",
-      "5.5",
+      "7.5",
       "0"
      ],
      "company": "bet365"
@@ -457,19 +398,19 @@
     "OU": {
      "open": [
       "1.83",
-      "144.5",
+      "128.5",
       "1.83",
       "0"
      ],
      "close": [
       "1.83",
-      "144.5",
+      "128.5",
       "1.83",
       "0"
      ],
      "current": [
       "1.83",
-      "144.5",
+      "128.5",
       "1.83",
       "0"
      ],
@@ -478,24 +419,106 @@
    }
   },
   {
-   "match_id": "xvkj9i3rdgza879",
-   "league": "TAURON Liga Women",
-   "home": "Budowlani Lodz Women",
-   "away": "Chemik Police Women",
-   "start": 1796661000,
-   "status": 100,
+   "match_id": "o07d9i4jj1rumqn",
+   "league": "",
+   "home": "",
+   "away": "Raision Loimu",
+   "start": 1796833800,
+   "status": 434,
    "odds": {
     "AH": {
      "open": [
-      "1.8",
+      "2.5",
       "1.5",
-      "1.9",
+      "1.5",
       "0"
      ],
      "close": [
+      "1.72",
+      "2.5",
+      "2",
+      "0"
+     ],
+     "current": [
+      "2.5",
+      "1.5",
+      "1.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.72",
+      "0",
+      "2",
+      "0"
+     ],
+     "close": [
+      "1.08",
+      "0",
+      "7",
+      "0"
+     ],
+     "current": [
+      "1.72",
+      "0",
+      "2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "185.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.9",
+      "141.5",
+      "1.8",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "185.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "vrqwpi2wweyu4kn",
+   "league": "",
+   "home": "",
+   "away": "Savo",
+   "start": 1796833800,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "jek3lin9jylb9ko",
+   "league": "",
+   "home": "",
+   "away": "Alianza Lima Women",
+   "start": 1796833800,
+   "status": 434,
+   "odds": {
+    "AH": {
+     "open": [
       "1.66",
       "1.5",
       "2.1",
+      "0"
+     ],
+     "close": [
+      "2",
+      "1.5",
+      "1.72",
       "0"
      ],
      "current": [
@@ -508,17 +531,17 @@
     },
     "1X2": {
      "open": [
+      "1.3",
+      "0",
+      "3.4",
+      "0"
+     ],
+     "close": [
       "1.36",
       "0",
       "3",
       "0"
      ],
-     "close": [
-      "1.3",
-      "0",
-      "3.4",
-      "0"
-     ],
      "current": [
       "1.3",
       "0",
@@ -530,13 +553,13 @@
     "OU": {
      "open": [
       "1.83",
-      "179.5",
+      "178.5",
       "1.83",
       "0"
      ],
      "close": [
       "1.83",
-      "178.5",
+      "189.5",
       "1.83",
       "0"
      ],
@@ -551,237 +574,109 @@
    }
   },
   {
-   "match_id": "o17pvi86rl3ay7j",
-   "league": "Extraliga Women",
-   "home": "Nyiregyhaza Women",
-   "away": "MCM Kaposvari Women",
-   "start": 1796662800,
-   "status": 100,
+   "match_id": "j374zirm3d8igko",
+   "league": "",
+   "home": "VaLePa",
+   "away": "",
+   "start": 1796833800,
+   "status": 436,
    "odds": {
     "AH": {
      "open": [
-      "2.25",
-      "-1.5",
-      "1.57",
-      "0"
-     ],
-     "close": [
-      "2.25",
-      "-1.5",
-      "1.57",
-      "0"
-     ],
-     "current": [
-      "2.25",
-      "-1.5",
-      "1.57",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "3.5",
-      "0",
-      "1.28",
-      "0"
-     ],
-     "close": [
-      "3.5",
-      "0",
-      "1.28",
-      "0"
-     ],
-     "current": [
-      "3.5",
-      "0",
-      "1.28",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "175.5",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "175.5",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "175.5",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "6975ridw8ljagk2",
-   "league": "I. Liga Women",
-   "home": "SMS PZPS Szczyrk Women",
-   "away": "Bialystok Women",
-   "start": 1796662800,
-   "status": 100,
-   "odds": {
-    "AH": {
-     "open": [
-      "2.25",
-      "1.5",
-      "1.57",
-      "0"
-     ],
-     "close": [
-      "2.25",
-      "1.5",
-      "1.57",
-      "0"
-     ],
-     "current": [
-      "2.25",
-      "1.5",
-      "1.57",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
       "1.66",
-      "0",
-      "2.1",
-      "0"
-     ],
-     "close": [
-      "1.66",
-      "0",
-      "2.1",
-      "0"
-     ],
-     "current": [
-      "1.66",
-      "0",
-      "2.1",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "179.5",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "179.5",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "179.5",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "8lk2oiw86p0tzq3",
-   "league": "Superliga Women",
-   "home": "Minyor Pernik Women",
-   "away": "Stoychev-Kaziyski Women",
-   "start": 1796662800,
-   "status": 100,
-   "odds": {
-    "1X2": {
-     "open": [
-      "1.12",
-      "0",
-      "5.5",
-      "0"
-     ],
-     "close": [
-      "1.12",
-      "0",
-      "5.5",
-      "0"
-     ],
-     "current": [
-      "1.12",
-      "0",
-      "5.5",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "xvkj9i3l84os879",
-   "league": "1. Division West",
-   "home": "Aarhus 1900",
-   "away": "Randers VK",
-   "start": 1796670000,
-   "status": 100,
-   "odds": {}
-  },
-  {
-   "match_id": "zrkn9i8rd24awql",
-   "league": "TAURON Liga Women",
-   "home": "MKS Kalisz Women",
-   "away": "Bielsko-Biala Women",
-   "start": 1796671800,
-   "status": 100,
-   "odds": {
-    "AH": {
-     "open": [
-      "1.5",
-      "-1.5",
       "2.5",
+      "2.1",
       "0"
      ],
-     "close": [
-      "1.61",
-      "-1.5",
-      "2.2",
-      "0"
-     ],
+     "close": [],
      "current": [
-      "1.61",
-      "-1.5",
-      "2.2",
+      "1.8",
+      "2.5",
+      "1.9",
       "0"
      ],
      "company": "bet365"
     },
     "1X2": {
      "open": [
-      "2",
+      "1.08",
       "0",
+      "7",
+      "0"
+     ],
+     "close": [],
+     "current": [
+      "1.1",
+      "0",
+      "6.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "138.5",
+      "1.83",
+      "0"
+     ],
+     "close": [],
+     "current": [
+      "1.83",
+      "141.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "vmqylioez93ugk9",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796835600,
+   "status": 432,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.2",
+      "-1.5",
+      "1.61",
+      "0"
+     ],
+     "close": [
+      "2",
+      "-1.5",
       "1.72",
       "0"
      ],
-     "close": [
-      "2.25",
+     "current": [
+      "1.72",
+      "-1.5",
+      "2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "3.5",
       "0",
-      "1.57",
+      "1.28",
+      "0"
+     ],
+     "close": [
+      "3",
+      "0",
+      "1.36",
       "0"
      ],
      "current": [
-      "2.25",
+      "2.5",
       "0",
-      "1.57",
+      "1.5",
       "0"
      ],
      "company": "bet365"
@@ -789,7 +684,7 @@
     "OU": {
      "open": [
       "1.83",
-      "183.5",
+      "176.5",
       "1.83",
       "0"
      ],
@@ -801,7 +696,7 @@
      ],
      "current": [
       "1.83",
-      "182.5",
+      "180.5",
       "1.83",
       "0"
      ],
@@ -810,72 +705,203 @@
    }
   },
   {
-   "match_id": "34kgxi5p2njue7o",
-   "league": "SuperLiga",
-   "home": "Sada Cruzeiro",
-   "away": "Praia Clube",
-   "start": 1796679000,
-   "status": 100,
+   "match_id": "xvkj9i3x350c879",
+   "league": "",
+   "home": "Calcit Kamnik Women",
+   "away": "Krim Women",
+   "start": 1796835600,
+   "status": 434,
    "odds": {
     "AH": {
      "open": [
-      "1.8",
+      "1.25",
+      "2.5",
+      "3.75",
+      "0"
+     ],
+     "close": [
+      "2.1",
       "1.5",
+      "1.66",
+      "0"
+     ],
+     "current": [
+      "1.25",
+      "2.5",
+      "3.75",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.04",
+      "0",
+      "9",
+      "0"
+     ],
+     "close": [
+      "1.33",
+      "0",
+      "3.25",
+      "0"
+     ],
+     "current": [
+      "1.04",
+      "0",
+      "9",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "124.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "177.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "124.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "zrkn9i8n801swql",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796835600,
+   "status": 434,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.2",
+      "-1.5",
+      "1.61",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "-2.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "2.2",
+      "-1.5",
+      "1.61",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "3.4",
+      "0",
+      "1.3",
+      "0"
+     ],
+     "close": [
+      "5.5",
+      "0",
+      "1.12",
+      "0"
+     ],
+     "current": [
+      "3.4",
+      "0",
+      "1.3",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "170.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "152.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "170.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "xvkj9i3pn9xc879",
+   "league": "",
+   "home": "Tromso",
+   "away": "",
+   "start": 1796835600,
+   "status": 434,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.5",
+      "-2.5",
+      "1.5",
+      "0"
+     ],
+     "close": [],
+     "current": [
+      "3.5",
+      "-2.5",
+      "1.28",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "8",
+      "0",
+      "1.06",
+      "0"
+     ],
+     "close": [],
+     "current": [
+      "10.5",
+      "0",
+      "1.02",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "135.5",
+      "1.83",
+      "0"
+     ],
+     "close": [],
+     "current": [
       "1.9",
-      "0"
-     ],
-     "close": [
+      "130.5",
       "1.8",
-      "1.5",
-      "1.9",
-      "0"
-     ],
-     "current": [
-      "1.8",
-      "1.5",
-      "1.9",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "close": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "current": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "184.5",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "184.5",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "184.5",
-      "1.83",
       "0"
      ],
      "company": "bet365"
@@ -883,248 +909,29 @@
    }
   },
   {
-   "match_id": "edq0yie0m5rbe7x",
-   "league": "SuperLiga",
-   "home": "Minas",
-   "away": "Volei Renata",
-   "start": 1796688000,
-   "status": 100,
+   "match_id": "edq0yiezodmie7x",
+   "league": "",
+   "home": "VKP Bratislava Women",
+   "away": "UKF Nitra Women",
+   "start": 1796835600,
+   "status": 434,
    "odds": {
     "AH": {
      "open": [
-      "2.5",
-      "1.5",
-      "1.5",
-      "0"
-     ],
-     "close": [
-      "1.4",
-      "-1.5",
-      "2.75",
-      "0"
-     ],
-     "current": [
-      "1.4",
-      "-1.5",
-      "2.75",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
       "1.72",
-      "0",
+      "2.5",
       "2",
       "0"
      ],
      "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "187.5",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "187.5",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "187.5",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "edq0yiw6324te7x",
-   "league": "Extraliga Women",
-   "home": "NVC CVS Women",
-   "away": "PVK Olymp Praha Women",
-   "start": 1796724000,
-   "status": 100,
-   "odds": {
-    "AH": {
-     "open": [
-      "1.4",
-      "-1.5",
-      "2.75",
-      "1"
-     ],
-     "close": [
-      "1.4",
-      "-1.5",
-      "2.75",
-      "1"
-     ],
-     "current": [
-      "1.4",
-      "-1.5",
-      "2.75",
-      "1"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "1.83",
-      "0",
-      "1.83",
-      "1"
-     ],
-     "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "1"
-     ],
-     "current": [
-      "1.83",
-      "0",
-      "1.83",
-      "1"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "184.5",
-      "1.83",
-      "1"
-     ],
-     "close": [
-      "1.83",
-      "184.5",
-      "1.83",
-      "1"
-     ],
-     "current": [
-      "1.83",
-      "184.5",
-      "1.83",
-      "1"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "g6768imn5ymhoqr",
-   "league": "Volleyball League",
-   "home": "KB Stars",
-   "away": "Suwon KEPCO Vixtorm",
-   "start": 1796724000,
-   "status": 100,
-   "odds": {
-    "AH": {
-     "open": [
-      "1.5",
-      "-1.5",
-      "2.5",
-      "0"
-     ],
-     "close": [
-      "1.5",
-      "-1.5",
-      "2.5",
-      "0"
-     ],
-     "current": [
-      "1.5",
-      "-1.5",
-      "2.5",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "2",
-      "0",
-      "1.72",
-      "0"
-     ],
-     "close": [
-      "2",
-      "0",
-      "1.72",
-      "0"
-     ],
-     "current": [
-      "2",
-      "0",
-      "1.72",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "186.5",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "186.5",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "186.5",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "o07d9i8y55ximqn",
-   "league": "Volleyball League Women",
-   "home": "Incheon Heungkuk Pink Spiders Women",
-   "away": "IBK Women",
-   "start": 1796724000,
-   "status": 100,
-   "odds": {
-    "AH": {
-     "open": [
       "1.44",
-      "-1.5",
+      "2.5",
       "2.62",
       "0"
      ],
-     "close": [
-      "1.72",
-      "-1.5",
-      "2",
-      "0"
-     ],
      "current": [
       "1.72",
-      "-1.5",
+      "2.5",
       "2",
       "0"
      ],
@@ -1132,21 +939,21 @@
     },
     "1X2": {
      "open": [
-      "1.9",
+      "1.14",
       "0",
-      "1.8",
+      "5",
       "0"
      ],
      "close": [
-      "2.5",
+      "1.06",
       "0",
-      "1.5",
+      "8",
       "0"
      ],
      "current": [
-      "2.5",
+      "1.14",
       "0",
-      "1.5",
+      "5",
       "0"
      ],
      "company": "bet365"
@@ -1154,19 +961,19 @@
     "OU": {
      "open": [
       "1.83",
-      "183.5",
+      "135.5",
       "1.83",
       "0"
      ],
      "close": [
       "1.83",
-      "181.5",
+      "129.5",
       "1.83",
       "0"
      ],
      "current": [
       "1.83",
-      "181.5",
+      "135.5",
       "1.83",
       "0"
      ],
@@ -1175,468 +982,314 @@
    }
   },
   {
-   "match_id": "ezk95izy15xu17n",
-   "league": "Sultanlar Ligi Women",
-   "home": "Fenerbahce Women",
-   "away": "Goztepe Women",
-   "start": 1796727600,
-   "status": 100,
+   "match_id": "63kvyiwlro8hxke",
+   "league": "",
+   "home": "",
+   "away": "Usti",
+   "start": 1796835600,
+   "status": 434,
    "odds": {
     "AH": {
      "open": [
-      "1.33",
-      "2.5",
-      "3.25",
-      "0"
-     ],
-     "close": [
-      "1.33",
-      "2.5",
-      "3.25",
-      "0"
-     ],
-     "current": [
-      "1.33",
-      "2.5",
-      "3.25",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "1.02",
-      "0",
-      "10.5",
-      "0"
-     ],
-     "close": [
-      "1.02",
-      "0",
-      "10.5",
-      "0"
-     ],
-     "current": [
-      "1.02",
-      "0",
-      "10.5",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.9",
-      "132.5",
-      "1.8",
-      "0"
-     ],
-     "close": [
-      "1.9",
-      "132.5",
-      "1.8",
-      "0"
-     ],
-     "current": [
-      "1.9",
-      "132.5",
-      "1.8",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "6975rid0g4zfgk2",
-   "league": "CVL Women",
-   "home": "Jiangsu Zenith Steel",
-   "away": "Fujian Anxi Tiekuanyin",
-   "start": 1796727600,
-   "status": 100,
-   "odds": {
-    "AH": {
-     "open": [
-      "1.3",
-      "2.5",
-      "3.4",
-      "0"
-     ],
-     "close": [
-      "1.3",
-      "2.5",
-      "3.4",
-      "0"
-     ],
-     "current": [
-      "1.3",
-      "2.5",
-      "3.4",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "1.03",
-      "0",
-      "10",
-      "0"
-     ],
-     "close": [
-      "1.03",
-      "0",
-      "10",
-      "0"
-     ],
-     "current": [
-      "1.03",
-      "0",
-      "10",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "128.5",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "128.5",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "128.5",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "8lk2oiwyrl6szq3",
-   "league": "CVL Women",
-   "home": "Shanghai Bright Ubest",
-   "away": "Shandong Rizhao Steel ",
-   "start": 1796727600,
-   "status": 100,
-   "odds": {
-    "AH": {
-     "open": [
-      "1.8",
-      "1.5",
-      "1.9",
-      "0"
-     ],
-     "close": [
-      "1.8",
-      "1.5",
-      "1.9",
-      "0"
-     ],
-     "current": [
-      "1.8",
-      "1.5",
-      "1.9",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "close": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "current": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "178.5",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "178.5",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "178.5",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "63kvyiw2glxuxke",
-   "league": "CVL Women",
-   "home": "Hebei XueRuyi",
-   "away": "Sichuan Women",
-   "start": 1796727600,
-   "status": 100,
-   "odds": {}
-  },
-  {
-   "match_id": "jek3lin18w8i9ko",
-   "league": "CVL Women",
-   "home": "Shenzhen Australian Tiger",
-   "away": "Liaoning Donggang Strawberry",
-   "start": 1796729400,
-   "status": 100,
-   "odds": {}
-  },
-  {
-   "match_id": "edq0yie5p9zce7x",
-   "league": "Club World Championship Women",
-   "home": "NEC Red Rockets Women",
-   "away": "Eczacibasi Women",
-   "start": 1796734800,
-   "status": 100,
-   "odds": {
-    "AH": {
-     "open": [
-      "3",
-      "-2.5",
-      "1.36",
-      "0"
-     ],
-     "close": [
-      "3",
-      "-2.5",
-      "1.36",
-      "0"
-     ],
-     "current": [
-      "3",
-      "-2.5",
-      "1.36",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "10",
-      "0",
-      "1.03",
-      "0"
-     ],
-     "close": [
-      "10",
-      "0",
-      "1.03",
-      "0"
-     ],
-     "current": [
-      "10",
-      "0",
-      "1.03",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "132.5",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "132.5",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "132.5",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "m2q1pidnggjieq6",
-   "league": "National League",
-   "home": "Atyrau",
-   "away": "Zhayik Uralsk",
-   "start": 1796734800,
-   "status": 100,
-   "odds": {
-    "1X2": {
-     "open": [
-      "2.2",
-      "0",
-      "1.61",
-      "0"
-     ],
-     "close": [
-      "2.2",
-      "0",
-      "1.61",
-      "0"
-     ],
-     "current": [
-      "2.2",
-      "0",
-      "1.61",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "zrkn9i8n99jswql",
-   "league": "National League",
-   "home": "Burevestnik Almaty",
-   "away": "Aktobe",
-   "start": 1796734800,
-   "status": 100,
-   "odds": {
-    "1X2": {
-     "open": [
-      "1.2",
-      "0",
-      "4.33",
-      "0"
-     ],
-     "close": [
-      "1.2",
-      "0",
-      "4.33",
-      "0"
-     ],
-     "current": [
-      "1.2",
-      "0",
-      "4.33",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "oj7xoi23631u47g",
-   "league": "National League",
-   "home": "Taraz Jambil",
-   "away": "Okzhetpes",
-   "start": 1796734800,
-   "status": 100,
-   "odds": {
-    "1X2": {
-     "open": [
-      "4.5",
-      "0",
-      "1.16",
-      "0"
-     ],
-     "close": [
-      "4.5",
-      "0",
-      "1.16",
-      "0"
-     ],
-     "current": [
-      "4.5",
-      "0",
-      "1.16",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "vmqylio8p8jsgk9",
-   "league": "National League",
-   "home": "Zhetyssu Zhastar",
-   "away": "Kuanysh",
-   "start": 1796734800,
-   "status": 100,
-   "odds": {
-    "1X2": {
-     "open": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "close": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "current": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "edq0yiene13te7x",
-   "league": "Prime Volleyball",
-   "home": "Goa Guardians",
-   "away": "Hyderabad Black Hawks",
-   "start": 1796734800,
-   "status": 99,
-   "odds": {}
-  },
-  {
-   "match_id": "o17pvi89ep8iy7j",
-   "league": "Austria Cup Women",
-   "home": "Waldviertel Women",
-   "away": "Brunnenbau Women",
-   "start": 1796736600,
-   "status": 438,
-   "odds": {
-    "AH": {
-     "open": [
-      "1.61",
-      "-2.5",
-      "2.2",
-      "0"
-     ],
-     "close": [
-      "1.22",
+      "1.4",
       "-1.5",
-      "4",
+      "2.75",
       "1"
+     ],
+     "close": [
+      "1.4",
+      "-1.5",
+      "2.75",
+      "1"
+     ],
+     "current": [
+      "1.4",
+      "-1.5",
+      "2.75",
+      "1"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "1"
+     ],
+     "current": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "184.5",
+      "1.83",
+      "1"
+     ],
+     "close": [
+      "1.83",
+      "184.5",
+      "1.83",
+      "1"
+     ],
+     "current": [
+      "1.83",
+      "184.5",
+      "1.83",
+      "1"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "vrqwpimj39lu4kn",
+   "league": "",
+   "home": "Politechnika Lublin",
+   "away": "HAOK Mladost",
+   "start": 1796835600,
+   "status": 434,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.33",
+      "2.5",
+      "3.25",
+      "0"
+     ],
+     "close": [],
+     "current": [
+      "1.33",
+      "2.5",
+      "3.25",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.02",
+      "0",
+      "11",
+      "0"
+     ],
+     "close": [
+      "1",
+      "0",
+      "17",
+      "0"
+     ],
+     "current": [
+      "1.01",
+      "0",
+      "15",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "135.5",
+      "1.83",
+      "0"
+     ],
+     "close": [],
+     "current": [
+      "1.83",
+      "135.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "g6768im8r1dhoqr",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796835600,
+   "status": 99,
+   "odds": {
+    "1X2": {
+     "open": [
+      "3.75",
+      "0",
+      "1.25",
+      "0"
+     ],
+     "close": [
+      "3.75",
+      "0",
+      "1.25",
+      "0"
+     ],
+     "current": [
+      "3.75",
+      "0",
+      "1.25",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "9gkldiwdd46bmqx",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796835600,
+   "status": 434,
+   "odds": {
+    "1X2": {
+     "open": [
+      "8",
+      "0",
+      "1.06",
+      "0"
+     ],
+     "close": [
+      "9",
+      "0",
+      "1.04",
+      "0"
+     ],
+     "current": [
+      "8",
+      "0",
+      "1.06",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "34kgxi56e93se7o",
+   "league": "",
+   "home": "RSU-MVS 2 Women",
+   "away": "",
+   "start": 1796836500,
+   "status": 432,
+   "odds": {}
+  },
+  {
+   "match_id": "zrkn9i8r3ggswql",
+   "league": "",
+   "home": "AONS Milon",
+   "away": "Poitiers",
+   "start": 1796837400,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "2",
+      "1.5",
+      "1.72",
+      "0"
+     ],
+     "close": [
+      "1.66",
+      "-1.5",
+      "2.1",
+      "0"
+     ],
+     "current": [
+      "1.66",
+      "-1.5",
+      "2.1",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.5",
+      "0",
+      "2.5",
+      "0"
+     ],
+     "close": [
+      "2.37",
+      "0",
+      "1.53",
+      "0"
+     ],
+     "current": [
+      "2.37",
+      "0",
+      "1.53",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "181.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "181.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "181.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "o07d9i826eycmqn",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796837400,
+   "status": 14,
+   "odds": {}
+  },
+  {
+   "match_id": "vrqwpimn86oc4kn",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796837400,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.53",
+      "-2.5",
+      "2.37",
+      "0"
+     ],
+     "close": [
+      "1.53",
+      "-2.5",
+      "2.37",
+      "0"
      ],
      "current": [
       "1.53",
@@ -1654,9 +1307,9 @@
       "0"
      ],
      "close": [
-      "1.06",
+      "3.75",
       "0",
-      "8",
+      "1.25",
       "0"
      ],
      "current": [
@@ -1670,19 +1323,19 @@
     "OU": {
      "open": [
       "1.83",
-      "163.5",
+      "168.5",
       "1.83",
       "0"
      ],
      "close": [
       "1.83",
-      "170.5",
+      "168.5",
       "1.83",
       "0"
      ],
      "current": [
       "1.83",
-      "169.5",
+      "168.5",
       "1.83",
       "0"
      ],
@@ -1691,24 +1344,1016 @@
    }
   },
   {
-   "match_id": "edq0yie8zxdhe7x",
-   "league": "Volleyball League",
-   "home": "Al-Rayyan",
-   "away": "Al Gharafa",
-   "start": 1796738400,
-   "status": 434,
+   "match_id": "ezk95iz1ggxu17n",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796837400,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.57",
+      "2.5",
+      "2.25",
+      "0"
+     ],
+     "close": [
+      "1.36",
+      "2.5",
+      "3",
+      "0"
+     ],
+     "current": [
+      "1.36",
+      "2.5",
+      "3",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.07",
+      "0",
+      "7.5",
+      "0"
+     ],
+     "close": [
+      "1.04",
+      "0",
+      "9",
+      "0"
+     ],
+     "current": [
+      "1.04",
+      "0",
+      "9",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "135.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "131.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "131.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "34kgxi56e1yhe7o",
+   "league": "",
+   "home": "UNIZA Zilina Women",
+   "away": "",
+   "start": 1796837400,
+   "status": 1,
    "odds": {
     "AH": {
      "open": [
       "1.72",
-      "2.5",
+      "1.5",
       "2",
       "0"
      ],
      "close": [
-      "1.2",
+      "1.72",
+      "1.5",
+      "2",
+      "0"
+     ],
+     "current": [
+      "1.72",
+      "1.5",
+      "2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "close": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "current": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "172.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "172.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "172.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "ndkzziv00llaxk3",
+   "league": "",
+   "home": "OK 7 Lukavac",
+   "away": "",
+   "start": 1796837400,
+   "status": 1,
+   "odds": {
+    "1X2": {
+     "open": [
+      "2",
+      "0",
+      "1.72",
+      "0"
+     ],
+     "close": [
+      "2",
+      "0",
+      "1.72",
+      "0"
+     ],
+     "current": [
+      "2",
+      "0",
+      "1.72",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "9gkldiwd8erimqx",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796837400,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "ndkzziv0wyncxk3",
+   "league": "",
+   "home": "Blat",
+   "away": "",
+   "start": 1796837400,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "ezk95iz00mef17n",
+   "league": "",
+   "home": "Warnemunde",
+   "away": "",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.5",
+      "-1.5",
       "2.5",
-      "4.33",
+      "0"
+     ],
+     "close": [
+      "1.5",
+      "-1.5",
+      "2.5",
+      "0"
+     ],
+     "current": [
+      "1.5",
+      "-1.5",
+      "2.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "2",
+      "0",
+      "1.72",
+      "0"
+     ],
+     "close": [
+      "2",
+      "0",
+      "1.72",
+      "0"
+     ],
+     "current": [
+      "2",
+      "0",
+      "1.72",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "185.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "185.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "185.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "zrkn9i8rdewcwql",
+   "league": "",
+   "home": "KSG Warszawa Women",
+   "away": "Gedania Gdansk Women",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "edq0yiexnnefe7x",
+   "league": "",
+   "home": "Luneburg",
+   "away": "",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.57",
+      "1.5",
+      "2.25",
+      "0"
+     ],
+     "close": [
+      "1.66",
+      "1.5",
+      "2.1",
+      "0"
+     ],
+     "current": [
+      "1.66",
+      "1.5",
+      "2.1",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.25",
+      "0",
+      "3.75",
+      "0"
+     ],
+     "close": [
+      "1.28",
+      "0",
+      "3.5",
+      "0"
+     ],
+     "current": [
+      "1.28",
+      "0",
+      "3.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "182.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "182.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "182.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "m2q1pid04xdieq6",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.5",
+      "-1.5",
+      "2.5",
+      "0"
+     ],
+     "close": [
+      "1.61",
+      "-1.5",
+      "2.2",
+      "0"
+     ],
+     "current": [
+      "1.61",
+      "-1.5",
+      "2.2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "2",
+      "0",
+      "1.72",
+      "0"
+     ],
+     "close": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "current": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "182.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "181.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "181.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "j374zire8rvtgko",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.72",
+      "1.5",
+      "2",
+      "0"
+     ],
+     "close": [
+      "1.72",
+      "1.5",
+      "2",
+      "0"
+     ],
+     "current": [
+      "1.72",
+      "1.5",
+      "2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "close": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "current": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "172.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "172.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "172.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "63kvyiw2j52cxke",
+   "league": "",
+   "home": "",
+   "away": "Piacenza",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "4",
+      "-2.5",
+      "1.22",
+      "0"
+     ],
+     "close": [
+      "4.5",
+      "-2.5",
+      "1.16",
+      "0"
+     ],
+     "current": [
+      "4.5",
+      "-2.5",
+      "1.16",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "11",
+      "0",
+      "1.02",
+      "0"
+     ],
+     "close": [
+      "12",
+      "0",
+      "1.01",
+      "0"
+     ],
+     "current": [
+      "12",
+      "0",
+      "1.01",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.8",
+      "127.5",
+      "1.9",
+      "0"
+     ],
+     "close": [
+      "1.57",
+      "124.5",
+      "2.25",
+      "0"
+     ],
+     "current": [
+      "1.57",
+      "124.5",
+      "2.25",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "edq0yiezomwce7x",
+   "league": "",
+   "home": "",
+   "away": "Olympiacos",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.2",
+      "-2.5",
+      "1.61",
+      "0"
+     ],
+     "close": [
+      "2.2",
+      "-2.5",
+      "1.61",
+      "0"
+     ],
+     "current": [
+      "2.2",
+      "-2.5",
+      "1.61",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "7.5",
+      "0",
+      "1.07",
+      "0"
+     ],
+     "close": [
+      "7.5",
+      "0",
+      "1.07",
+      "0"
+     ],
+     "current": [
+      "7.5",
+      "0",
+      "1.07",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "137.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "137.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "137.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "6975rid4z3eagk2",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.61",
+      "-1.5",
+      "2.2",
+      "0"
+     ],
+     "close": [
+      "1.61",
+      "-1.5",
+      "2.2",
+      "0"
+     ],
+     "current": [
+      "1.61",
+      "-1.5",
+      "2.2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "close": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "current": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "181.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "181.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "181.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "63kvyiwlrmnixke",
+   "league": "",
+   "home": "Giesen",
+   "away": "",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.37",
+      "-1.5",
+      "1.53",
+      "0"
+     ],
+     "close": [
+      "2.37",
+      "-1.5",
+      "1.53",
+      "0"
+     ],
+     "current": [
+      "2.37",
+      "-1.5",
+      "1.53",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "3.75",
+      "0",
+      "1.25",
+      "0"
+     ],
+     "close": [
+      "3.75",
+      "0",
+      "1.25",
+      "0"
+     ],
+     "current": [
+      "3.75",
+      "0",
+      "1.25",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "175.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "175.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "175.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "l6kexi05668ivq5",
+   "league": "",
+   "home": "Ladies in Black Aachen Women",
+   "away": "",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "4",
+      "-2.5",
+      "1.22",
+      "0"
+     ],
+     "close": [
+      "4",
+      "-2.5",
+      "1.22",
+      "0"
+     ],
+     "current": [
+      "4",
+      "-2.5",
+      "1.22",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "11",
+      "0",
+      "1.02",
+      "0"
+     ],
+     "close": [
+      "11",
+      "0",
+      "1.02",
+      "0"
+     ],
+     "current": [
+      "11",
+      "0",
+      "1.02",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "128.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "128.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "128.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "ndkzziv0jjesxk3",
+   "league": "",
+   "home": "Anioly Torun",
+   "away": "",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "g6768im8rlmsoqr",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {
+    "1X2": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "9gkldiwdr84umqx",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "8lk2oiwl3pytzq3",
+   "league": "",
+   "home": "Ilidza",
+   "away": "",
+   "start": 1796839200,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "vmqylix23z9fgk9",
+   "league": "",
+   "home": "UVC Graz 2 Women",
+   "away": "",
+   "start": 1796841000,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.44",
+      "-1.5",
+      "2.62",
+      "0"
+     ],
+     "close": [
+      "1.44",
+      "-1.5",
+      "2.62",
+      "0"
+     ],
+     "current": [
+      "1.44",
+      "-1.5",
+      "2.62",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "179.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "179.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "179.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "o07d9i8y2leumqn",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796841000,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.44",
+      "2.5",
+      "2.62",
+      "0"
+     ],
+     "close": [
+      "1.44",
+      "2.5",
+      "2.62",
       "0"
      ],
      "current": [
@@ -1721,21 +2366,21 @@
     },
     "1X2": {
      "open": [
-      "1.1",
+      "1.04",
       "0",
-      "6.5",
+      "9",
       "0"
      ],
      "close": [
-      "1.01",
+      "1.04",
       "0",
-      "13",
+      "9",
       "0"
      ],
      "current": [
-      "1.05",
+      "1.04",
       "0",
-      "8.5",
+      "9",
       "0"
      ],
      "company": "bet365"
@@ -1743,7 +2388,782 @@
     "OU": {
      "open": [
       "1.83",
-      "140.5",
+      "133.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "133.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "133.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "o17pvi86nmwhy7j",
+   "league": "",
+   "home": "Draisma",
+   "away": "Neftohimic Burgas",
+   "start": 1796841000,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.9",
+      "-1.5",
+      "1.8",
+      "0"
+     ],
+     "close": [
+      "1.72",
+      "-1.5",
+      "2",
+      "0"
+     ],
+     "current": [
+      "1.72",
+      "-1.5",
+      "2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "3",
+      "0",
+      "1.36",
+      "0"
+     ],
+     "close": [
+      "2.5",
+      "0",
+      "1.5",
+      "0"
+     ],
+     "current": [
+      "2.5",
+      "0",
+      "1.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "179.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "181.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "181.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "l6kexi4ljz4cvq5",
+   "league": "",
+   "home": "Nordenskov UIF",
+   "away": "",
+   "start": 1796842800,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "jr7oviwxlovsgk0",
+   "league": "",
+   "home": "TFSE Women",
+   "away": "",
+   "start": 1796842800,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "4.5",
+      "-2.5",
+      "1.16",
+      "0"
+     ],
+     "close": [
+      "2.5",
+      "-2.5",
+      "1.5",
+      "0"
+     ],
+     "current": [
+      "2.5",
+      "-2.5",
+      "1.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "10.5",
+      "0",
+      "1.02",
+      "0"
+     ],
+     "close": [
+      "7",
+      "0",
+      "1.08",
+      "0"
+     ],
+     "current": [
+      "7",
+      "0",
+      "1.08",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "122.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "130.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "130.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "8lk2oiw0525czq3",
+   "league": "",
+   "home": "Brescia Women",
+   "away": "",
+   "start": 1796842800,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "3.75",
+      "-2.5",
+      "1.25",
+      "0"
+     ],
+     "close": [
+      "3.75",
+      "-2.5",
+      "1.25",
+      "0"
+     ],
+     "current": [
+      "3.75",
+      "-2.5",
+      "1.25",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "11",
+      "0",
+      "1.02",
+      "0"
+     ],
+     "close": [
+      "11",
+      "0",
+      "1.02",
+      "0"
+     ],
+     "current": [
+      "11",
+      "0",
+      "1.02",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.8",
+      "129.5",
+      "1.9",
+      "0"
+     ],
+     "close": [
+      "1.8",
+      "129.5",
+      "1.9",
+      "0"
+     ],
+     "current": [
+      "1.8",
+      "129.5",
+      "1.9",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "wv78gigj2vyuoqr",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796842800,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.28",
+      "2.5",
+      "3.5",
+      "0"
+     ],
+     "close": [
+      "1.28",
+      "2.5",
+      "3.5",
+      "0"
+     ],
+     "current": [
+      "1.28",
+      "2.5",
+      "3.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.04",
+      "0",
+      "9",
+      "0"
+     ],
+     "close": [
+      "1.04",
+      "0",
+      "9",
+      "0"
+     ],
+     "current": [
+      "1.04",
+      "0",
+      "9",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "128.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "128.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "128.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "oj7xoi232evu47g",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796842800,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.2",
+      "2.5",
+      "1.61",
+      "0"
+     ],
+     "close": [
+      "2.2",
+      "2.5",
+      "1.61",
+      "0"
+     ],
+     "current": [
+      "2.2",
+      "2.5",
+      "1.61",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.25",
+      "0",
+      "3.75",
+      "0"
+     ],
+     "close": [
+      "1.25",
+      "0",
+      "3.75",
+      "0"
+     ],
+     "current": [
+      "1.25",
+      "0",
+      "3.75",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "162.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "162.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "162.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "g6768im8rvvuoqr",
+   "league": "",
+   "home": "Modena",
+   "away": "",
+   "start": 1796842800,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "8lk2oiwl441azq3",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796842800,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.66",
+      "-1.5",
+      "2.1",
+      "0"
+     ],
+     "close": [
+      "1.66",
+      "-1.5",
+      "2.1",
+      "0"
+     ],
+     "current": [
+      "1.66",
+      "-1.5",
+      "2.1",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "close": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "current": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "175.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "175.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "175.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "63kvyiwl6erixke",
+   "league": "",
+   "home": "",
+   "away": "Kakanj",
+   "start": 1796842800,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "527r6i5zgxnc47e",
+   "league": "",
+   "home": "",
+   "away": "Noujoum Jounieh",
+   "start": 1796842800,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "oj7xoivop58u47g",
+   "league": "",
+   "home": "Antwerp Women",
+   "away": "Roeselare Women",
+   "start": 1796844600,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.61",
+      "-2.5",
+      "2.2",
+      "0"
+     ],
+     "close": [
+      "1.72",
+      "-2.5",
+      "2",
+      "0"
+     ],
+     "current": [
+      "1.72",
+      "-2.5",
+      "2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "3.75",
+      "0",
+      "1.25",
+      "0"
+     ],
+     "close": [
+      "4.33",
+      "0",
+      "1.2",
+      "0"
+     ],
+     "current": [
+      "4.33",
+      "0",
+      "1.2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "162.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "142.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "142.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "vmqylix234mhgk9",
+   "league": "",
+   "home": "",
+   "away": "Zoersel Women",
+   "start": 1796844600,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.8",
+      "2.5",
+      "1.9",
+      "0"
+     ],
+     "close": [
+      "1.5",
+      "2.5",
+      "2.5",
+      "0"
+     ],
+     "current": [
+      "1.5",
+      "2.5",
+      "2.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.14",
+      "0",
+      "5",
+      "0"
+     ],
+     "close": [
+      "1.08",
+      "0",
+      "7",
+      "0"
+     ],
+     "current": [
+      "1.08",
+      "0",
+      "7",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "137.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "130.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "130.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "o17pvil5gxnsy7j",
+   "league": "",
+   "home": "Tchalou Women",
+   "away": "Richia Michelbeke Women",
+   "start": 1796844600,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "6975ridwvmyagk2",
+   "league": "",
+   "home": "Bergamo Women",
+   "away": "",
+   "start": 1796844600,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.61",
+      "1.5",
+      "2.2",
+      "0"
+     ],
+     "close": [
+      "1.61",
+      "1.5",
+      "2.2",
+      "0"
+     ],
+     "current": [
+      "1.61",
+      "1.5",
+      "2.2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.28",
+      "0",
+      "3.5",
+      "0"
+     ],
+     "close": [
+      "1.28",
+      "0",
+      "3.5",
+      "0"
+     ],
+     "current": [
+      "1.28",
+      "0",
+      "3.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "177.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "177.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "177.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "63kvyiwz4y9axke",
+   "league": "",
+   "home": "Chieri '76 Women",
+   "away": "San Giovanni Women",
+   "start": 1796844600,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.61",
+      "2.5",
+      "2.2",
+      "0"
+     ],
+     "close": [
+      "1.61",
+      "2.5",
+      "2.2",
+      "0"
+     ],
+     "current": [
+      "1.61",
+      "2.5",
+      "2.2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.07",
+      "0",
+      "7.5",
+      "0"
+     ],
+     "close": [
+      "1.07",
+      "0",
+      "7.5",
+      "0"
+     ],
+     "current": [
+      "1.07",
+      "0",
+      "7.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "137.5",
       "1.83",
       "0"
      ],
@@ -1755,7 +3175,7 @@
      ],
      "current": [
       "1.83",
-      "134.5",
+      "137.5",
       "1.83",
       "0"
      ],
@@ -1764,60 +3184,352 @@
    }
   },
   {
-   "match_id": "9gkldiwrvodumqx",
-   "league": "Austria Cup Women",
-   "home": "Bisamberg Women",
-   "away": "Linz-Steg Women",
-   "start": 1796738400,
-   "status": 436,
+   "match_id": "jek3linx9zeb9ko",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796844600,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.5",
+      "-2.5",
+      "1.5",
+      "0"
+     ],
+     "close": [
+      "2.5",
+      "-2.5",
+      "1.5",
+      "0"
+     ],
+     "current": [
+      "2.5",
+      "-2.5",
+      "1.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "8.5",
+      "0",
+      "1.05",
+      "0"
+     ],
+     "close": [
+      "8.5",
+      "0",
+      "1.05",
+      "0"
+     ],
+     "current": [
+      "8.5",
+      "0",
+      "1.05",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "135.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "135.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "135.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "vrqwpim1nyru4kn",
+   "league": "",
+   "home": "",
+   "away": "Cuneo Women",
+   "start": 1796844600,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.8",
+      "1.5",
+      "1.9",
+      "0"
+     ],
+     "close": [
+      "1.8",
+      "1.5",
+      "1.9",
+      "0"
+     ],
+     "current": [
+      "1.8",
+      "1.5",
+      "1.9",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "close": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "current": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "179.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "179.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "179.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "ndqm9im4oljfrkv",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796844600,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "2",
+      "-2.5",
+      "1.72",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "-2.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "-2.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "7",
+      "0",
+      "1.08",
+      "0"
+     ],
+     "close": [
+      "6.5",
+      "0",
+      "1.1",
+      "0"
+     ],
+     "current": [
+      "6.5",
+      "0",
+      "1.1",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "139.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "143.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "143.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "34kgxi5vww3be7o",
+   "league": "",
+   "home": "Perugia",
+   "away": "",
+   "start": 1796844600,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.25",
+      "2.5",
+      "3.75",
+      "0"
+     ],
+     "close": [
+      "1.25",
+      "2.5",
+      "3.75",
+      "0"
+     ],
+     "current": [
+      "1.25",
+      "2.5",
+      "3.75",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.01",
+      "0",
+      "13",
+      "0"
+     ],
+     "close": [
+      "1.01",
+      "0",
+      "13",
+      "0"
+     ],
+     "current": [
+      "1.01",
+      "0",
+      "13",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "133.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "133.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "133.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "8lk2oiw0yymazq3",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796844600,
+   "status": 1,
    "odds": {}
   },
   {
-   "match_id": "ndqm9im4op2srkv",
-   "league": "Serie A2",
-   "home": "Brescia",
-   "away": "Grottazzolina",
-   "start": 1796742000,
+   "match_id": "jr7oviwxm80cgk0",
+   "league": "",
+   "home": "",
+   "away": "Manacor",
+   "start": 1796844600,
    "status": 1,
    "odds": {
     "AH": {
      "open": [
-      "1.72",
-      "-2.5",
-      "2",
+      "1.9",
+      "2.5",
+      "1.8",
       "0"
      ],
      "close": [
-      "1.83",
-      "-2.5",
-      "1.83",
+      "2.1",
+      "2.5",
+      "1.66",
       "0"
      ],
      "current": [
-      "1.83",
-      "-2.5",
-      "1.83",
+      "2.1",
+      "2.5",
+      "1.66",
       "0"
      ],
      "company": "bet365"
     },
     "1X2": {
      "open": [
-      "5",
-      "0",
       "1.14",
+      "0",
+      "5",
       "0"
      ],
      "close": [
-      "6",
+      "1.16",
       "0",
-      "1.11",
+      "4.5",
       "0"
      ],
      "current": [
-      "6",
+      "1.16",
       "0",
-      "1.11",
+      "4.5",
       "0"
      ],
      "company": "bet365"
@@ -1825,19 +3537,19 @@
     "OU": {
      "open": [
       "1.83",
-      "154.5",
+      "148.5",
       "1.83",
       "0"
      ],
      "close": [
       "1.83",
-      "145.5",
+      "167.5",
       "1.83",
       "0"
      ],
      "current": [
       "1.83",
-      "145.5",
+      "167.5",
       "1.83",
       "0"
      ],
@@ -1846,51 +3558,51 @@
    }
   },
   {
-   "match_id": "ndkzzivmgmdsxk3",
-   "league": "1. Divisao Women",
-   "home": "Vilacondense Women",
-   "away": "Clube Kairos Women",
-   "start": 1796742000,
+   "match_id": "ndkzzivjxdouxk3",
+   "league": "",
+   "home": "",
+   "away": "VfB Friedrichshafen",
+   "start": 1796844600,
    "status": 1,
    "odds": {
     "AH": {
      "open": [
+      "2.2",
       "1.5",
-      "-1.5",
-      "2.5",
+      "1.61",
       "0"
      ],
      "close": [
+      "2.2",
       "1.5",
-      "-1.5",
-      "2.5",
+      "1.61",
       "0"
      ],
      "current": [
+      "2.2",
       "1.5",
-      "-1.5",
-      "2.5",
+      "1.61",
       "0"
      ],
      "company": "bet365"
     },
     "1X2": {
      "open": [
-      "2",
+      "1.61",
       "0",
-      "1.72",
+      "2.2",
       "0"
      ],
      "close": [
-      "2",
+      "1.61",
       "0",
-      "1.72",
+      "2.2",
       "0"
      ],
      "current": [
-      "2",
+      "1.61",
       "0",
-      "1.72",
+      "2.2",
       "0"
      ],
      "company": "bet365"
@@ -1919,12 +3631,534 @@
    }
   },
   {
-   "match_id": "34kgxi5w53rae7o",
-   "league": "Prime Volleyball",
-   "home": "Bengaluru Torpedoes",
-   "away": "Ahmedabad Defenders",
-   "start": 1796742000,
-   "status": 99,
+   "match_id": "o07d9i8zvdlcmqn",
+   "league": "",
+   "home": "Lindemans Aalst",
+   "away": "Fenerbahce",
+   "start": 1796844600,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.83",
+      "-2.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "-2.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "-2.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "6",
+      "0",
+      "1.11",
+      "0"
+     ],
+     "close": [
+      "6",
+      "0",
+      "1.11",
+      "0"
+     ],
+     "current": [
+      "6",
+      "0",
+      "1.11",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "143.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "143.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "143.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "wv78gigrlzvtoqr",
+   "league": "",
+   "home": "",
+   "away": "Chabeb Batroun",
+   "start": 1796844600,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "o17pvi8z02rhy7j",
+   "league": "",
+   "home": "Heidelberg Women",
+   "away": "",
+   "start": 1796846400,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.25",
+      "1.5",
+      "1.57",
+      "0"
+     ],
+     "close": [
+      "2.25",
+      "1.5",
+      "1.57",
+      "0"
+     ],
+     "current": [
+      "2.25",
+      "1.5",
+      "1.57",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.61",
+      "0",
+      "2.2",
+      "0"
+     ],
+     "close": [
+      "1.61",
+      "0",
+      "2.2",
+      "0"
+     ],
+     "current": [
+      "1.61",
+      "0",
+      "2.2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "182.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "182.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "182.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "o07d9i826oyumqn",
+   "league": "",
+   "home": "",
+   "away": "Zhetysu Women",
+   "start": 1796846400,
+   "status": 1,
+   "odds": {
+    "1X2": {
+     "open": [
+      "1.03",
+      "0",
+      "10",
+      "0"
+     ],
+     "close": [
+      "1.03",
+      "0",
+      "10",
+      "0"
+     ],
+     "current": [
+      "1.03",
+      "0",
+      "10",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "o07d9i8vee0amqn",
+   "league": "",
+   "home": "",
+   "away": "Circolo Women",
+   "start": 1796848200,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "vrqwpim8wers4kn",
+   "league": "",
+   "home": "Brasilia Volei Women",
+   "away": "",
+   "start": 1796851800,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.57",
+      "-1.5",
+      "2.25",
+      "0"
+     ],
+     "close": [
+      "1.57",
+      "-1.5",
+      "2.25",
+      "0"
+     ],
+     "current": [
+      "1.57",
+      "-1.5",
+      "2.25",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "close": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "current": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "182.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "182.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "182.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "wv78gigmnwlsoqr",
+   "league": "",
+   "home": "Universitario de Deportes Women",
+   "away": "Atenea Women",
+   "start": 1796855400,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.25",
+      "2.5",
+      "1.57",
+      "0"
+     ],
+     "close": [
+      "2.25",
+      "2.5",
+      "1.57",
+      "0"
+     ],
+     "current": [
+      "2.25",
+      "2.5",
+      "1.57",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.28",
+      "0",
+      "3.5",
+      "0"
+     ],
+     "close": [
+      "1.28",
+      "0",
+      "3.5",
+      "0"
+     ],
+     "current": [
+      "1.28",
+      "0",
+      "3.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "166.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "166.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "166.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "vrqwpimn8rou4kn",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796859000,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "ndqm9imz10jurkv",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796860800,
+   "status": 1,
+   "odds": {
+    "AH": {
+     "open": [
+      "2",
+      "-1.5",
+      "1.72",
+      "0"
+     ],
+     "close": [
+      "2",
+      "-1.5",
+      "1.72",
+      "0"
+     ],
+     "current": [
+      "2",
+      "-1.5",
+      "1.72",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "3.25",
+      "0",
+      "1.33",
+      "0"
+     ],
+     "close": [
+      "3.25",
+      "0",
+      "1.33",
+      "0"
+     ],
+     "current": [
+      "3.25",
+      "0",
+      "1.33",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "178.5",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "178.5",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "178.5",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "l6kexi09815cvq5",
+   "league": "",
+   "home": "KAL Jumbos",
+   "away": "",
+   "start": 1796896800,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "ndqm9im4w94hrkv",
+   "league": "",
+   "home": "GS Caltex Women",
+   "away": "Hyundai E&C Hillstate Women",
+   "start": 1796896800,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "6975rid0grjfgk2",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796900400,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "8lk2oiwyr39uzq3",
+   "league": "",
+   "home": "",
+   "away": "Tianjin Food Group",
+   "start": 1796900400,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "63kvyiw2g63fxke",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796900400,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "jek3lin18m5s9ko",
+   "league": "",
+   "home": "Zhejiang Zhende",
+   "away": "",
+   "start": 1796900400,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "o07d9i8g5ngcmqn",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796900400,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "vrqwpimz403u4kn",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796902200,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "63kvyiw2g6xtxke",
+   "league": "",
+   "home": "Shandong Qingdao",
+   "away": "",
+   "start": 1796904000,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "ndqm9imoz5zfrkv",
+   "league": "",
+   "home": "",
+   "away": "Zhetysu Women",
+   "start": 1796907600,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "8lk2oiwywl0tzq3",
+   "league": "",
+   "home": "Ahmedabad Defenders",
+   "away": "Mumbai Meteors",
+   "start": 1796907600,
+   "status": 1,
+   "odds": {}
+  },
+  {
+   "match_id": "63kvyiw2wlmixke",
+   "league": "",
+   "home": "",
+   "away": "",
+   "start": 1796914800,
+   "status": 1,
    "odds": {}
   }
  ]
