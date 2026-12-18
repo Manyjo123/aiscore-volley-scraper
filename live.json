@@ -1,47 +1,783 @@
 {
- "generated": "2026-12-18T14:23:25Z",
+ "generated": "2026-12-18T19:07:51Z",
  "matches": [
   {
-   "match_id": "jek3liplz8rf9ko",
-   "league": "",
-   "home": "KP Brno Women",
-   "away": "NVC CVS Women",
-   "start": "1797602400",
+   "match_id": "ezk95iw4826u17n",
+   "league": "1. liga",
+   "home": "MFF Prague",
+   "away": "CZU Prague",
+   "start": "1797616800",
+   "status": "436",
+   "set_home": 2,
+   "set_away": 0,
+   "sets": [
+    [
+     27,
+     25
+    ],
+    [
+     25,
+     23
+    ],
+    [
+     4,
+     4
+    ]
+   ],
+   "pt_home": 56,
+   "pt_away": 52,
+   "odds": {}
+  },
+  {
+   "match_id": "o17pvil5x5xcy7j",
+   "league": "1. liga Women",
+   "home": "Plzen Women",
+   "away": "Kladno Women",
+   "start": "1797616800",
+   "status": "436",
+   "set_home": 2,
+   "set_away": 1,
+   "sets": [
+    [
+     25,
+     14
+    ],
+    [
+     25,
+     20
+    ],
+    [
+     7,
+     13
+    ]
+   ],
+   "pt_home": 57,
+   "pt_away": 47,
+   "odds": {}
+  },
+  {
+   "match_id": "m2q1pidg9xzfeq6",
+   "league": "Opap Championship",
+   "home": "Omonia",
+   "away": "Anagennisis",
+   "start": "1797616800",
+   "status": "436",
+   "set_home": 2,
+   "set_away": 1,
+   "sets": [
+    [
+     26,
+     24
+    ],
+    [
+     25,
+     19
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "pt_home": 55,
+   "pt_away": 49,
+   "odds": {
+    "1X2": {
+     "open": [
+      "1.3",
+      "0",
+      "3.4",
+      "0"
+     ],
+     "close": [
+      "1.3",
+      "0",
+      "3.4",
+      "0"
+     ],
+     "current": [
+      "1.08",
+      "0",
+      "7",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "zrkn9i89dg1hwql",
+   "league": "Opap Championship",
+   "home": "Anorthosis",
+   "away": "Pafos",
+   "start": "1797616800",
+   "status": "434",
+   "set_home": 0,
+   "set_away": 2,
+   "sets": [
+    [
+     18,
+     25
+    ],
+    [
+     17,
+     22
+    ]
+   ],
+   "pt_home": 35,
+   "pt_away": 47,
+   "odds": {
+    "1X2": {
+     "open": [
+      "2.62",
+      "0",
+      "1.44",
+      "0"
+     ],
+     "close": [
+      "2.62",
+      "0",
+      "1.44",
+      "0"
+     ],
+     "current": [
+      "7.5",
+      "0",
+      "1.07",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "9gkldiw3ve2imqx",
+   "league": "Opap Championship",
+   "home": "Karava",
+   "away": "Salamina",
+   "start": "1797616800",
+   "status": "436",
+   "set_home": 0,
+   "set_away": 2,
+   "sets": [
+    [
+     17,
+     25
+    ],
+    [
+     23,
+     25
+    ]
+   ],
+   "pt_home": 40,
+   "pt_away": 50,
+   "odds": {
+    "1X2": {
+     "open": [
+      "3.75",
+      "0",
+      "1.25",
+      "0"
+     ],
+     "close": [
+      "3.75",
+      "0",
+      "1.25",
+      "0"
+     ],
+     "current": [
+      "17",
+      "0",
+      "1",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "ndqm9im51y3urkv",
+   "league": "Superliga",
+   "home": "Ribnica",
+   "away": "Nis",
+   "start": "1797616800",
+   "status": "436",
+   "set_home": 1,
+   "set_away": 1,
+   "sets": [
+    [
+     22,
+     25
+    ],
+    [
+     12,
+     7
+    ]
+   ],
+   "pt_home": 34,
+   "pt_away": 32,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.66",
+      "0",
+      "2.1",
+      "0"
+     ],
+     "close": [
+      "1.66",
+      "0",
+      "2.1",
+      "0"
+     ],
+     "current": [
+      "1.57",
+      "0",
+      "2.25",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "2.37",
+      "0",
+      "1.53",
+      "0"
+     ],
+     "close": [
+      "2.37",
+      "0",
+      "1.53",
+      "0"
+     ],
+     "current": [
+      "4.33",
+      "0",
+      "1.2",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "vmqylix2421agk9",
+   "league": "1. liga Women",
+   "home": "Orion Prague Women",
+   "away": "Hradec Kralove Women",
+   "start": "1797619500",
+   "status": "432",
+   "set_home": 1,
+   "set_away": 0,
+   "sets": [
+    [
+     21,
+     18
+    ]
+   ],
+   "pt_home": 21,
+   "pt_away": 18,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.8",
+      "0",
+      "1.9",
+      "0"
+     ],
+     "close": [
+      "1.8",
+      "0",
+      "1.9",
+      "0"
+     ],
+     "current": [
+      "2.1",
+      "0",
+      "1.66",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.53",
+      "0",
+      "2.37",
+      "0"
+     ],
+     "close": [
+      "1.53",
+      "0",
+      "2.37",
+      "0"
+     ],
+     "current": [
+      "1.2",
+      "0",
+      "4.33",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "jr7oviwxxvotgk0",
+   "league": "1. Bundesliga",
+   "home": "Karlsruhe",
+   "away": "Giesen",
+   "start": "1797620400",
    "status": "432",
    "set_home": 0,
    "set_away": 1,
    "sets": [
     [
-     18,
-     21
+     7,
+     11
     ]
    ],
-   "pt_home": 18,
-   "pt_away": 21,
-   "odds": {}
+   "pt_home": 7,
+   "pt_away": 11,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.1",
+      "0",
+      "1.66",
+      "0"
+     ],
+     "close": [
+      "2.1",
+      "0",
+      "1.66",
+      "0"
+     ],
+     "current": [
+      "1.9",
+      "0",
+      "1.8",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "3.4",
+      "0",
+      "1.3",
+      "0"
+     ],
+     "close": [
+      "3.4",
+      "0",
+      "1.3",
+      "0"
+     ],
+     "current": [
+      "6.5",
+      "0",
+      "1.1",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
   },
   {
-   "match_id": "zrkn9i8060lhwql",
-   "league": "",
-   "home": "Ternopil Women",
-   "away": "Polesie Zhytomyr Women",
-   "start": "1797602400",
-   "status": "434",
+   "match_id": "jek3linjlggi9ko",
+   "league": "Ligue A",
+   "home": "Cannes",
+   "away": "Tours",
+   "start": "1797620400",
+   "status": "432",
+   "set_home": 1,
+   "set_away": 0,
+   "sets": [
+    [
+     9,
+     6
+    ]
+   ],
+   "pt_home": 9,
+   "pt_away": 6,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.9",
+      "0",
+      "1.8",
+      "0"
+     ],
+     "close": [
+      "1.9",
+      "0",
+      "1.8",
+      "0"
+     ],
+     "current": [
+      "1.4",
+      "0",
+      "2.75",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "3",
+      "0",
+      "1.36",
+      "0"
+     ],
+     "close": [
+      "3",
+      "0",
+      "1.36",
+      "0"
+     ],
+     "current": [
+      "1.9",
+      "0",
+      "1.8",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "o07d9i86jvmsmqn",
+   "league": "Ligue A",
+   "home": "Montpellier",
+   "away": "Tourcoing",
+   "start": "1797620400",
+   "status": "432",
    "set_home": 0,
    "set_away": 1,
    "sets": [
     [
-     12,
-     25
-    ],
-    [
-     1,
-     1
+     5,
+     7
     ]
    ],
-   "pt_home": 13,
-   "pt_away": 26,
-   "odds": {}
+   "pt_home": 5,
+   "pt_away": 7,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.57",
+      "0",
+      "2.25",
+      "0"
+     ],
+     "close": [
+      "1.57",
+      "0",
+      "2.25",
+      "0"
+     ],
+     "current": [
+      "1.66",
+      "0",
+      "2.1",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "close": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "current": [
+      "2.37",
+      "0",
+      "1.53",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "l6kexi0e903svq5",
+   "league": "Mizunodeild Women",
+   "home": "Volsungur Women",
+   "away": "Afturelding Women",
+   "start": "1797620400",
+   "status": "432",
+   "set_home": 0,
+   "set_away": 1,
+   "sets": [
+    [
+     3,
+     6
+    ]
+   ],
+   "pt_home": 3,
+   "pt_away": 6,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.75",
+      "0",
+      "1.4",
+      "0"
+     ],
+     "close": [
+      "2.75",
+      "0",
+      "1.4",
+      "0"
+     ],
+     "current": [
+      "3.75",
+      "0",
+      "1.25",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "7.5",
+      "0",
+      "1.07",
+      "0"
+     ],
+     "close": [
+      "7.5",
+      "0",
+      "1.07",
+      "0"
+     ],
+     "current": [
+      "9",
+      "0",
+      "1.04",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.8",
+      "0",
+      "1.9",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "jek3lin3lp5s9ko",
+   "league": "Superliga",
+   "home": "Partizan",
+   "away": "Crvena zvezda",
+   "start": "1797620400",
+   "status": "432",
+   "set_home": 1,
+   "set_away": 0,
+   "sets": [
+    [
+     7,
+     5
+    ]
+   ],
+   "pt_home": 7,
+   "pt_away": 5,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.37",
+      "0",
+      "1.53",
+      "0"
+     ],
+     "close": [
+      "2.37",
+      "0",
+      "1.53",
+      "0"
+     ],
+     "current": [
+      "2.1",
+      "0",
+      "1.66",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.66",
+      "0",
+      "2.1",
+      "0"
+     ],
+     "close": [
+      "1.66",
+      "0",
+      "2.1",
+      "0"
+     ],
+     "current": [
+      "1.53",
+      "0",
+      "2.37",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
   }
  ]
 }
