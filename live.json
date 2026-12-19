@@ -1,240 +1,66 @@
 {
- "generated": "2026-12-19T20:25:29Z",
+ "generated": "2026-12-19T23:15:15Z",
  "matches": [
   {
-   "match_id": "6975ridwvj8fgk2",
-   "league": "",
-   "home": "Reggio Emilia",
-   "away": "Pineto",
-   "start": "1797708600",
-   "status": "434",
-   "set_home": 1,
-   "set_away": 1,
-   "sets": [
-    [
-     23,
-     25
-    ],
-    [
-     20,
-     18
-    ]
-   ],
-   "pt_home": 43,
-   "pt_away": 43,
-   "odds": {
-    "AH": {
-     "open": [
-      "2",
-      "0",
-      "1.72",
-      "0"
-     ],
-     "close": [
-      "2",
-      "0",
-      "1.72",
-      "0"
-     ],
-     "current": [
-      "3.25",
-      "0",
-      "1.33",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "1.5",
-      "0",
-      "2.5",
-      "0"
-     ],
-     "close": [
-      "1.5",
-      "0",
-      "2.5",
-      "0"
-     ],
-     "current": [
-      "1.72",
-      "0",
-      "2",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "vmqylioep49igk9",
-   "league": "",
-   "home": "Brescia Women",
-   "away": "Chieri '76 Women",
-   "start": "1797708600",
-   "status": "434",
-   "set_home": 1,
-   "set_away": 1,
-   "sets": [
-    [
-     19,
-     25
-    ],
-    [
-     20,
-     17
-    ]
-   ],
-   "pt_home": 39,
-   "pt_away": 42,
-   "odds": {
-    "AH": {
-     "open": [
-      "1.9",
-      "0",
-      "1.8",
-      "0"
-     ],
-     "close": [
-      "1.9",
-      "0",
-      "1.8",
-      "0"
-     ],
-     "current": [
-      "3.25",
-      "0",
-      "1.33",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "6.5",
-      "0",
-      "1.1",
-      "0"
-     ],
-     "close": [
-      "6.5",
-      "0",
-      "1.1",
-      "0"
-     ],
-     "current": [
-      "6.5",
-      "0",
-      "1.1",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "zrkn9i8ljoptwql",
-   "league": "",
-   "home": "Mackenzie Women",
-   "away": "Fluminense Women",
-   "start": "1797708600",
-   "status": "434",
+   "match_id": "ezk95izgoojb17n",
+   "league": "LNSV Women",
+   "home": "Regatas Lima Women",
+   "away": "Circolo Women",
+   "start": "1797717600",
+   "status": "436",
    "set_home": 0,
    "set_away": 2,
    "sets": [
     [
-     21,
+     22,
      25
     ],
     [
-     13,
-     16
+     23,
+     25
     ]
    ],
-   "pt_home": 34,
-   "pt_away": 41,
+   "pt_home": 45,
+   "pt_away": 50,
    "odds": {
     "AH": {
      "open": [
-      "2.62",
+      "1.83",
       "0",
-      "1.44",
+      "1.83",
       "0"
      ],
      "close": [
-      "2.62",
+      "1.83",
       "0",
-      "1.44",
+      "1.83",
       "0"
      ],
      "current": [
-      "1.66",
+      "1.61",
       "0",
-      "2.1",
+      "2.2",
       "0"
      ],
      "company": "bet365"
     },
     "1X2": {
      "open": [
-      "1.72",
+      "1.14",
       "0",
-      "2",
+      "5",
       "0"
      ],
      "close": [
-      "1.72",
+      "1.14",
       "0",
-      "2",
+      "5",
       "0"
      ],
      "current": [
-      "4.33",
+      "2.75",
       "0",
-      "1.2",
+      "1.4",
       "0"
      ],
      "company": "bet365"
