@@ -1,66 +1,66 @@
 {
- "generated": "2026-12-20T13:40:43Z",
+ "generated": "2026-12-20T17:56:17Z",
  "matches": [
   {
-   "match_id": "ndqm9iy168jfrkv",
-   "league": "2. Bundesliga Women",
-   "home": "Hartberg 2 Women",
-   "away": "Hausmannstatten Women",
-   "start": "1797771600",
+   "match_id": "9gkldijgdelfmqx",
+   "league": "AVL",
+   "home": "Waldviertel",
+   "away": "UVC Graz",
+   "start": "1797786000",
    "status": "434",
-   "set_home": 1,
-   "set_away": 1,
+   "set_home": 0,
+   "set_away": 2,
    "sets": [
     [
      18,
      25
     ],
     [
-     19,
-     13
+     23,
+     24
     ]
    ],
-   "pt_home": 37,
-   "pt_away": 38,
+   "pt_home": 41,
+   "pt_away": 49,
    "odds": {
     "AH": {
      "open": [
-      "2",
+      "1.9",
       "0",
-      "1.72",
+      "1.8",
       "0"
      ],
      "close": [
-      "2",
+      "1.9",
       "0",
-      "1.72",
+      "1.8",
       "0"
      ],
      "current": [
-      "1.44",
+      "2",
       "0",
-      "2.62",
+      "1.72",
       "0"
      ],
      "company": "bet365"
     },
     "1X2": {
      "open": [
-      "3.5",
+      "1.53",
       "0",
-      "1.28",
+      "2.37",
       "0"
      ],
      "close": [
-      "3.5",
+      "1.53",
       "0",
-      "1.28",
+      "2.37",
       "0"
      ],
      "current": [
-      "2.2",
+      "3",
       "0",
-      "1.61",
+      "1.36",
       "0"
      ],
      "company": "bet365"
@@ -89,24 +89,136 @@
    }
   },
   {
-   "match_id": "8lk2oiw15ywfzq3",
-   "league": "National League Women",
-   "home": "Burevestnik Women",
-   "away": "Turan Women",
-   "start": "1797771600",
+   "match_id": "m2q1pi6oy16seq6",
+   "league": "SuperLiga",
+   "home": "Montana",
+   "away": "Deya Volley",
+   "start": "1797786000",
+   "status": "434",
+   "set_home": 1,
+   "set_away": 1,
+   "sets": [
+    [
+     23,
+     25
+    ],
+    [
+     19,
+     17
+    ]
+   ],
+   "pt_home": 42,
+   "pt_away": 42,
+   "odds": {
+    "AH": {
+     "open": [
+      "2.25",
+      "0",
+      "1.57",
+      "0"
+     ],
+     "close": [
+      "2.25",
+      "0",
+      "1.57",
+      "0"
+     ],
+     "current": [
+      "1.44",
+      "0",
+      "2.62",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.66",
+      "0",
+      "2.1",
+      "0"
+     ],
+     "close": [
+      "1.66",
+      "0",
+      "2.1",
+      "0"
+     ],
+     "current": [
+      "2",
+      "0",
+      "1.72",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "wv78gig2jwjtoqr",
+   "league": "Serie A2",
+   "home": "Lagonegro",
+   "away": "Grottazzolina",
+   "start": "1797786000",
    "status": "434",
    "set_home": 0,
    "set_away": 1,
    "sets": [
     [
-     14,
+     21,
      25
+    ],
+    [
+     17,
+     17
     ]
    ],
-   "pt_home": 14,
-   "pt_away": 25,
+   "pt_home": 38,
+   "pt_away": 42,
    "odds": {
     "AH": {
+     "open": [
+      "1.4",
+      "0",
+      "2.75",
+      "0"
+     ],
+     "close": [
+      "1.4",
+      "0",
+      "2.75",
+      "0"
+     ],
+     "current": [
+      "2.2",
+      "0",
+      "1.61",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
      "open": [
       "1.83",
       "0",
@@ -127,128 +239,104 @@
      ],
      "company": "bet365"
     },
-    "1X2": {
+    "OU": {
      "open": [
-      "1.12",
+      "1.83",
       "0",
-      "5.5",
+      "1.83",
       "0"
      ],
      "close": [
-      "1.12",
+      "1.83",
       "0",
-      "5.5",
+      "1.83",
       "0"
      ],
      "current": [
       "1.83",
       "0",
       "1.83",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "34kgxi5vnxxbe7o",
+   "league": "Serie A2",
+   "home": "Ravenna",
+   "away": "Belluno",
+   "start": "1797786000",
+   "status": "436",
+   "set_home": 2,
+   "set_away": 0,
+   "sets": [
+    [
+     25,
+     21
+    ],
+    [
+     25,
+     17
+    ]
+   ],
+   "pt_home": 50,
+   "pt_away": 38,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.72",
+      "0",
+      "2",
+      "0"
+     ],
+     "close": [
+      "1.72",
+      "0",
+      "2",
+      "0"
+     ],
+     "current": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.33",
+      "0",
+      "3.25",
+      "0"
+     ],
+     "close": [
+      "1.33",
+      "0",
+      "3.25",
+      "0"
+     ],
+     "current": [
+      "1.04",
+      "0",
+      "9",
       "0"
      ],
      "company": "bet365"
     },
     "OU": {
      "open": [
-      "1.9",
-      "0",
-      "1.8",
-      "0"
-     ],
-     "close": [
-      "1.9",
-      "0",
-      "1.8",
-      "0"
-     ],
-     "current": [
       "1.83",
       "0",
       "1.83",
       "0"
      ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "zrkn9i83e5obwql",
-   "league": "Sultanlar Ligi Women",
-   "home": "Manisa BB Women",
-   "away": "Fenerbahce Women",
-   "start": "1797771600",
-   "status": "434",
-   "set_home": 0,
-   "set_away": 2,
-   "sets": [
-    [
-     15,
-     25
-    ],
-    [
-     12,
-     13
-    ]
-   ],
-   "pt_home": 27,
-   "pt_away": 38,
-   "odds": {
-    "1X2": {
-     "open": [
-      "17",
-      "0",
-      "1",
-      "0"
-     ],
      "close": [
-      "17",
+      "1.83",
       "0",
-      "1",
-      "0"
-     ],
-     "current": [
-      "21",
-      "0",
-      "1",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "9gkldiwpr6ramqx",
-   "league": "Sultanlar Ligi Women",
-   "home": "Zeren Spor Women",
-   "away": "Aras Kargo Women",
-   "start": "1797771600",
-   "status": "434",
-   "set_home": 0,
-   "set_away": 2,
-   "sets": [
-    [
-     21,
-     25
-    ],
-    [
-     5,
-     7
-    ]
-   ],
-   "pt_home": 26,
-   "pt_away": 32,
-   "odds": {
-    "AH": {
-     "open": [
-      "1.53",
-      "0",
-      "2.37",
-      "0"
-     ],
-     "close": [
-      "1.53",
-      "0",
-      "2.37",
+      "1.83",
       "0"
      ],
      "current": [
@@ -258,8 +346,32 @@
       "0"
      ],
      "company": "bet365"
-    },
-    "1X2": {
+    }
+   }
+  },
+  {
+   "match_id": "ndqm9im4dxxbrkv",
+   "league": "PlusLiga",
+   "home": "Rzeszow",
+   "away": "Barkom",
+   "start": "1797786000",
+   "status": "436",
+   "set_home": 2,
+   "set_away": 0,
+   "sets": [
+    [
+     25,
+     16
+    ],
+    [
+     25,
+     18
+    ]
+   ],
+   "pt_home": 50,
+   "pt_away": 34,
+   "odds": {
+    "AH": {
      "open": [
       "2.1",
       "0",
@@ -273,9 +385,117 @@
       "0"
      ],
      "current": [
-      "5.5",
+      "1.22",
       "0",
+      "4",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.14",
+      "0",
+      "5",
+      "0"
+     ],
+     "close": [
+      "1.14",
+      "0",
+      "5",
+      "0"
+     ],
+     "current": [
+      "1.01",
+      "0",
+      "17",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "OU": {
+     "open": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "close": [
+      "1.83",
+      "0",
+      "1.83",
+      "0"
+     ],
+     "current": [
+      "1.9",
+      "0",
+      "1.8",
+      "0"
+     ],
+     "company": "bet365"
+    }
+   }
+  },
+  {
+   "match_id": "g6768imnym4uoqr",
+   "league": "Extraliga Women",
+   "home": "Brusno Women",
+   "away": "SVK Pezinok Women",
+   "start": "1797786000",
+   "status": "436",
+   "set_home": 2,
+   "set_away": 0,
+   "sets": [
+    [
+     28,
+     26
+    ],
+    [
+     25,
+     13
+    ]
+   ],
+   "pt_home": 53,
+   "pt_away": 39,
+   "odds": {
+    "AH": {
+     "open": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "close": [
+      "1.36",
+      "0",
+      "3",
+      "0"
+     ],
+     "current": [
       "1.12",
+      "0",
+      "5.5",
+      "0"
+     ],
+     "company": "bet365"
+    },
+    "1X2": {
+     "open": [
+      "1.04",
+      "0",
+      "9",
+      "0"
+     ],
+     "close": [
+      "1.04",
+      "0",
+      "9",
+      "0"
+     ],
+     "current": [
+      "1",
+      "0",
+      "17",
       "0"
      ],
      "company": "bet365"
@@ -304,61 +524,61 @@
    }
   },
   {
-   "match_id": "ndqm9im4g4ghrkv",
-   "league": "Elitserien Women",
-   "home": "Lunds VK Women",
-   "away": "Sollentuna Women",
-   "start": "1797772500",
-   "status": "432",
+   "match_id": "vmqylio10g4igk9",
+   "league": "Club World Championship",
+   "home": "Zawiercie",
+   "away": "Perugia",
+   "start": "1797786000",
+   "status": "434",
    "set_home": 0,
    "set_away": 1,
    "sets": [
     [
-     19,
-     22
+     14,
+     18
     ]
    ],
-   "pt_home": 19,
-   "pt_away": 22,
+   "pt_home": 14,
+   "pt_away": 18,
    "odds": {
     "AH": {
      "open": [
-      "1.53",
+      "1.8",
       "0",
-      "2.37",
+      "1.9",
       "0"
      ],
      "close": [
-      "1.53",
+      "1.8",
       "0",
-      "2.37",
+      "1.9",
       "0"
      ],
      "current": [
-      "1.66",
+      "2.37",
       "0",
-      "2.1",
+      "1.53",
       "0"
      ],
      "company": "bet365"
     },
     "1X2": {
      "open": [
-      "3.75",
+      "2.62",
       "0",
-      "1.25",
+      "1.44",
       "0"
      ],
      "close": [
-      "3.75",
+      "2.62",
       "0",
-      "1.25",
+      "1.44",
       "0"
      ],
      "current": [
-      "4.5",
+      "7.5",
       "0",
-      "1.16",
+      "1.07",
       "0"
      ],
      "company": "bet365"
