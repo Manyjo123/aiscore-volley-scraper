@@ -1,91 +1,45 @@
 {
- "generated": "2026-12-20T20:58:09Z",
+ "generated": "2026-12-21T00:12:07Z",
  "matches": [
   {
-   "match_id": "8lk2oiw09ngazq3",
-   "league": "TAURON Liga Women",
-   "home": "Chemik Police Women",
-   "away": "Opole Women",
-   "start": "1797795000",
-   "status": "436",
-   "set_home": 2,
-   "set_away": 1,
+   "match_id": "zrkn9i8eddwuwql",
+   "league": "LNSV Women",
+   "home": "Latino Amisa Women",
+   "away": "{'8': 5485491524603046252, '13': 7954884641790386541}",
+   "start": "1797809400",
+   "status": "434",
+   "set_home": 0,
+   "set_away": 2,
    "sets": [
     [
-     35,
-     33
+     19,
+     25
     ],
     [
-     25,
-     23
-    ],
-    [
-     3,
-     7
+     1,
+     6
     ]
    ],
-   "pt_home": 63,
-   "pt_away": 63,
+   "pt_home": 20,
+   "pt_away": 31,
    "odds": {
-    "AH": {
-     "open": [
-      "2.62",
-      "0",
-      "1.44",
-      "0"
-     ],
-     "close": [
-      "2.62",
-      "0",
-      "1.44",
-      "0"
-     ],
-     "current": [
-      "1.9",
-      "0",
-      "1.8",
-      "0"
-     ],
-     "company": "bet365"
-    },
     "1X2": {
      "open": [
-      "1.8",
+      "7.5",
       "0",
-      "1.9",
+      "1.07",
       "0"
      ],
      "close": [
-      "1.8",
+      "7.5",
       "0",
-      "1.9",
+      "1.07",
       "0"
      ],
      "current": [
-      "1.16",
+      "13",
       "0",
-      "4.5",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "0",
-      "1.83",
+      "1.01",
       "0"
      ],
      "company": "bet365"
