@@ -1,377 +1,66 @@
 {
- "generated": "2026-12-22T17:19:46Z",
+ "generated": "2026-12-22T22:15:27Z",
  "matches": [
   {
-   "match_id": "ezk95iz1jrrs17n",
-   "league": "League Cup",
-   "home": "Olympiacos",
-   "away": "Panathinaikos",
-   "start": "1797957000",
+   "match_id": "9gkldiwygnxsmqx",
+   "league": "Superliga Women",
+   "home": "ABEL Moda Volei Women",
+   "away": "Sesi Bauru Women",
+   "start": "1797975000",
    "status": "434",
-   "set_home": 0,
+   "set_home": 1,
    "set_away": 1,
-   "sets": [
-    [
-     6,
-     9
-    ]
-   ],
-   "pt_home": 6,
-   "pt_away": 9,
-   "odds": {
-    "1X2": {
-     "open": [
-      "2.1",
-      "0",
-      "1.66",
-      "0"
-     ],
-     "close": [
-      "2.1",
-      "0",
-      "1.66",
-      "0"
-     ],
-     "current": [
-      "4.5",
-      "0",
-      "1.16",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "o07d9i8y69ytmqn",
-   "league": "Premier League",
-   "home": "H. Kfar Saba",
-   "away": "Hapoel Sva Rehovot",
-   "start": "1797957900",
-   "status": "434",
-   "set_home": 0,
-   "set_away": 2,
    "sets": [
     [
      20,
      25
     ],
     [
-     2,
-     6
+     12,
+     7
     ]
    ],
-   "pt_home": 22,
-   "pt_away": 31,
+   "pt_home": 32,
+   "pt_away": 32,
    "odds": {
     "AH": {
      "open": [
-      "1.66",
+      "1.9",
       "0",
-      "2.1",
+      "1.8",
       "0"
      ],
      "close": [
-      "1.66",
+      "1.9",
       "0",
-      "2.1",
+      "1.8",
       "0"
      ],
      "current": [
-      "2.1",
+      "2.62",
       "0",
-      "1.66",
+      "1.44",
       "0"
      ],
      "company": "bet365"
     },
     "1X2": {
      "open": [
-      "2.25",
+      "6.5",
       "0",
-      "1.57",
+      "1.1",
       "0"
      ],
      "close": [
-      "2.25",
+      "6.5",
       "0",
-      "1.57",
+      "1.1",
       "0"
      ],
      "current": [
-      "6",
-      "0",
-      "1.11",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "vrqwpim18poc4kn",
-   "league": "Premier League",
-   "home": "Maccabi Ashdod",
-   "away": "Hapoel Kiryat Ata",
-   "start": "1797958800",
-   "status": "432",
-   "set_home": 1,
-   "set_away": 0,
-   "sets": [
-    [
-     20,
-     14
-    ]
-   ],
-   "pt_home": 20,
-   "pt_away": 14,
-   "odds": {
-    "AH": {
-     "open": [
-      "1.72",
-      "0",
-      "2",
-      "0"
-     ],
-     "close": [
-      "1.72",
-      "0",
-      "2",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "close": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "current": [
-      "1.14",
-      "0",
       "5",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
       "0",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "ezk95iz50v3a17n",
-   "league": "TAURON I. Liga",
-   "home": "Czarni Radom",
-   "away": "Sedziszow Malopolski",
-   "start": "1797958800",
-   "status": "432",
-   "set_home": 1,
-   "set_away": 0,
-   "sets": [
-    [
-     20,
-     15
-    ]
-   ],
-   "pt_home": 20,
-   "pt_away": 15,
-   "odds": {
-    "AH": {
-     "open": [
-      "1.8",
-      "0",
-      "1.9",
-      "0"
-     ],
-     "close": [
-      "1.8",
-      "0",
-      "1.9",
-      "0"
-     ],
-     "current": [
-      "1.66",
-      "0",
-      "2.1",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "close": [
-      "1.36",
-      "0",
-      "3",
-      "0"
-     ],
-     "current": [
-      "1.08",
-      "0",
-      "7",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "l6kexi0e9jrfvq5",
-   "league": "TAURON I. Liga",
-   "home": "AZS Poznan",
-   "away": "Swidnik",
-   "start": "1797958800",
-   "status": "432",
-   "set_home": 0,
-   "set_away": 0,
-   "sets": [
-    [
-     18,
-     18
-    ]
-   ],
-   "pt_home": 18,
-   "pt_away": 18,
-   "odds": {
-    "AH": {
-     "open": [
-      "1.5",
-      "0",
-      "2.5",
-      "0"
-     ],
-     "close": [
-      "1.5",
-      "0",
-      "2.5",
-      "0"
-     ],
-     "current": [
-      "1.61",
-      "0",
-      "2.2",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "2",
-      "0",
-      "1.72",
-      "0"
-     ],
-     "close": [
-      "2",
-      "0",
-      "1.72",
-      "0"
-     ],
-     "current": [
-      "2.25",
-      "0",
-      "1.57",
+      "1.14",
       "0"
      ],
      "company": "bet365"
