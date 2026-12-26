@@ -1,319 +1,62 @@
 {
- "generated": "2026-12-26T06:21:52Z",
+ "generated": "2026-12-26T13:33:05Z",
  "matches": [
   {
-   "match_id": "zrkn9i8rn88fwql",
-   "league": "SV.League",
-   "home": "Shinshu Matsumoto Tridents",
-   "away": "Voreas Hokkaido",
-   "start": "1798261500",
-   "status": "436",
-   "set_home": 0,
-   "set_away": 1,
-   "sets": [
-    [
-     21,
-     25
-    ]
-   ],
-   "pt_home": 21,
-   "pt_away": 25,
-   "odds": {
-    "AH": {
-     "open": [
-      "2.1",
-      "0",
-      "1.66",
-      "0"
-     ],
-     "close": [
-      "2.1",
-      "0",
-      "1.66",
-      "0"
-     ],
-     "current": [
-      "2.75",
-      "0",
-      "1.4",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "3.75",
-      "0",
-      "1.25",
-      "0"
-     ],
-     "close": [
-      "3.75",
-      "0",
-      "1.25",
-      "0"
-     ],
-     "current": [
-      "15",
-      "0",
-      "1.01",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.8",
-      "0",
-      "1.9",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "oj7xoi2132jh47g",
-   "league": "SV.League",
-   "home": "FC Tokyo",
-   "away": "Panasonic Panthers",
-   "start": "1798261500",
-   "status": "436",
-   "set_home": 0,
-   "set_away": 2,
-   "sets": [
-    [
-     20,
-     25
-    ],
-    [
-     13,
-     14
-    ]
-   ],
-   "pt_home": 33,
-   "pt_away": 39,
-   "odds": {
-    "AH": {
-     "open": [
-      "2.37",
-      "0",
-      "1.53",
-      "0"
-     ],
-     "close": [
-      "2.37",
-      "0",
-      "1.53",
-      "0"
-     ],
-     "current": [
-      "3.25",
-      "0",
-      "1.33",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "4",
-      "0",
-      "1.22",
-      "0"
-     ],
-     "close": [
-      "4",
-      "0",
-      "1.22",
-      "0"
-     ],
-     "current": [
-      "12",
-      "0",
-      "1.01",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.66",
-      "0",
-      "2.1",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "j374zir8zz1tgko",
-   "league": "SV.League Women",
-   "home": "Himeji Victorina Women",
-   "away": "Kurobe Aqua Fairies Women",
-   "start": "1798261500",
-   "status": "436",
-   "set_home": 2,
-   "set_away": 0,
-   "sets": [
-    [
-     25,
-     21
-    ],
-    [
-     29,
-     27
-    ]
-   ],
-   "pt_home": 54,
-   "pt_away": 48,
-   "odds": {
-    "AH": {
-     "open": [
-      "2.37",
-      "0",
-      "1.53",
-      "0"
-     ],
-     "close": [
-      "2.37",
-      "0",
-      "1.53",
-      "0"
-     ],
-     "current": [
-      "2.25",
-      "0",
-      "1.57",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "1X2": {
-     "open": [
-      "1.66",
-      "0",
-      "2.1",
-      "0"
-     ],
-     "close": [
-      "1.66",
-      "0",
-      "2.1",
-      "0"
-     ],
-     "current": [
-      "1.1",
-      "0",
-      "6.5",
-      "0"
-     ],
-     "company": "bet365"
-    },
-    "OU": {
-     "open": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "close": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "current": [
-      "1.83",
-      "0",
-      "1.83",
-      "0"
-     ],
-     "company": "bet365"
-    }
-   }
-  },
-  {
-   "match_id": "jr7oviwxdwgbgk0",
-   "league": "SV.League",
-   "home": "Osaka Sakai",
-   "away": "JTEKT",
-   "start": "1798265100",
+   "match_id": "edq0yieno90ie7x",
+   "league": "Efeler Ligi",
+   "home": "Alanya Bld",
+   "away": "Sungurlu",
+   "start": "1798290000",
    "status": "432",
    "set_home": 0,
    "set_away": 1,
    "sets": [
     [
-     17,
-     18
+     23,
+     25
     ]
    ],
-   "pt_home": 17,
-   "pt_away": 18,
+   "pt_home": 23,
+   "pt_away": 25,
    "odds": {
     "AH": {
      "open": [
-      "1.4",
-      "0",
-      "2.75",
-      "0"
-     ],
-     "close": [
-      "1.4",
-      "0",
-      "2.75",
-      "0"
-     ],
-     "current": [
       "1.53",
       "0",
       "2.37",
+      "0"
+     ],
+     "close": [
+      "1.53",
+      "0",
+      "2.37",
+      "0"
+     ],
+     "current": [
+      "3.4",
+      "0",
+      "1.3",
       "0"
      ],
      "company": "bet365"
     },
     "1X2": {
      "open": [
-      "1.83",
+      "1.25",
       "0",
-      "1.83",
+      "3.75",
       "0"
      ],
      "close": [
-      "1.83",
+      "1.25",
       "0",
-      "1.83",
+      "3.75",
       "0"
      ],
      "current": [
-      "2.1",
+      "1.75",
       "0",
-      "1.66",
+      "2",
       "0"
      ],
      "company": "bet365"
